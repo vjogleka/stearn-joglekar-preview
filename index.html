@@ -218,7 +218,7 @@ body:not(.ready) .ticks button.on::after{animation-play-state:paused}
 #peek.on{opacity:1}
 #peek img{width:100%;height:100%;object-fit:cover}
 
-/* ---------- Public owners band (bottom of page) ---------- */
+/* ---------- Collaborators + public owners band (bottom of page) ---------- */
 .owners-band{background:var(--panel);padding-block:clamp(48px,6vw,80px)}
 .ob-head{display:flex;justify-content:space-between;align-items:baseline;gap:8px 24px;flex-wrap:wrap;border-bottom:1.5px solid var(--petrol);padding-bottom:12px;margin-bottom:clamp(18px,2vw,26px)}
 .ob-head h2{font-size:clamp(20px,1.8vw,26px);font-weight:800;color:var(--petrol);letter-spacing:-.015em}
@@ -232,11 +232,8 @@ body:not(.ready) .ticks button.on::after{animation-play-state:paused}
 .ow li a:hover span:last-child{transform:translateX(4px)}
 .ow li .plain{display:block;padding:9px 0;border-top:1px solid var(--line);font-size:15px}
 
-/* ---------- Collaborators ---------- */
-.collab{padding-block:clamp(80px,9vw,140px)}
-.collab-head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;border-bottom:2px solid var(--petrol);padding-bottom:18px;margin:0 0 clamp(28px,3vw,44px)}
-.collab-head p{color:var(--mute);font-size:16px;max-width:40ch}
-.names{font-size:clamp(20px,2vw,30px);line-height:1.45;font-weight:500;letter-spacing:-.01em;color:var(--ink);max-width:72ch}
+.ob-sec+.ob-sec{margin-top:clamp(40px,4.5vw,64px)}
+.names{font-size:clamp(16px,1.3vw,19px);line-height:1.65;font-weight:500;color:var(--ink);max-width:110ch}
 .names span{white-space:nowrap}
 .names span::after{content:" / ";color:var(--brass-dim);font-weight:400;white-space:pre}
 .names span:last-child::after{content:""}
@@ -467,10 +464,10 @@ body.sheet-open #dots,body:not(.ready) #dots{opacity:0;pointer-events:none}
 <header class="hdr">
   <a class="brand" href="#top" aria-label="Stearn-Joglekar, Ltd. home"><b>Stearn-Joglekar, Ltd.</b><span>Consulting Structural Engineers</span></a>
   <nav class="nav" aria-label="Main">
-    <a href="#projects">Projects</a>
     <a href="#firm">Firm</a>
-    <a href="#services">Services</a>
+    <a href="#projects">Projects</a>
     <a href="#people">People</a>
+    <a href="#services">Services</a>
     <a href="#contact">Contact</a>
     <a class="tel" href="tel:+13124611800">312-461-1800</a>
     <button class="menu-btn" aria-expanded="false" aria-controls="menu">Menu</button>
@@ -482,8 +479,8 @@ body.sheet-open #dots,body:not(.ready) #dots{opacity:0;pointer-events:none}
   <ol>
     <li><a href="#firm">Firm</a></li>
     <li><a href="#projects">Projects</a></li>
-    <li><a href="#services">Services</a></li>
     <li><a href="#people">People</a></li>
+    <li><a href="#services">Services</a></li>
     <li><a href="#contact">Contact</a></li>
   </ol>
   <div class="m-foot">
@@ -559,6 +556,14 @@ body.sheet-open #dots,body:not(.ready) #dots{opacity:0;pointer-events:none}
     <div class="reel" id="reel" tabindex="0" aria-label="Selected projects, scroll sideways"></div>
   </section>
 
+  <section class="people wrap screen" id="people" data-dot="People" data-letter="C" aria-labelledby="pp-h">
+    <div class="chap"><span class="bub">C</span><span class="lab">People</span></div>
+    <div class="pp-head">
+      <h2 id="pp-h" class="h2">People</h2>
+    </div>
+    <div class="pp-all" id="pp-all"></div>
+  </section>
+
   <section class="archive wrap screen tall" id="all-projects" data-dot="All projects" data-letter="B" aria-labelledby="pj-h">
     <div class="chap"><span class="bub sm">B</span><span class="lab">Project index</span></div>
     <div class="pj-head">
@@ -572,14 +577,6 @@ body.sheet-open #dots,body:not(.ready) #dots{opacity:0;pointer-events:none}
     <div id="pj-out" aria-live="polite"></div>
   </section>
   <div id="peek" aria-hidden="true"><img alt=""></div>
-
-  <section class="collab wrap screen" id="collaborators" data-dot="Collaborators" data-letter="B" aria-labelledby="co-h">
-    <div class="collab-head">
-      <h2 id="co-h" class="h2">Collaborators</h2>
-      <p>Architects and partners on the projects shown here.</p>
-    </div>
-    <p class="names" id="names" data-reveal></p>
-  </section>
 
   <section class="services dark" id="services" data-dot="Services" data-letter="A" data-tone="dark" aria-labelledby="sv-h">
     <div class="sv-grid">
@@ -615,14 +612,6 @@ body.sheet-open #dots,body:not(.ready) #dots{opacity:0;pointer-events:none}
     </div>
   </section>
 
-  <section class="people wrap screen" id="people" data-dot="People" data-letter="C" aria-labelledby="pp-h">
-    <div class="chap"><span class="bub">C</span><span class="lab">People</span></div>
-    <div class="pp-head">
-      <h2 id="pp-h" class="h2">People</h2>
-    </div>
-    <div class="pp-all" id="pp-all"></div>
-  </section>
-
   <section class="contact dark screen" id="contact" data-dot="Contact" data-letter="D" data-tone="dark" aria-labelledby="ct-h">
     <div class="grid-lines" aria-hidden="true"><i style="left:var(--gut)"></i><b style="left:var(--gut)">A</b><i style="left:50%"></i><b style="left:50%">B</b></div>
     <div class="wrap">
@@ -642,10 +631,16 @@ body.sheet-open #dots,body:not(.ready) #dots{opacity:0;pointer-events:none}
     </div>
   </section>
 </main>
-<aside class="owners-band" aria-labelledby="ow-h">
+<aside class="owners-band" aria-label="Collaborators and public owners">
   <div class="wrap">
+    <div class="ob-sec" id="collaborators">
+      <div class="ob-head"><h2 id="co-h">Collaborators</h2><p>Architects and partners on the projects shown here.</p></div>
+      <p class="names" id="names"></p>
+    </div>
+    <div class="ob-sec">
     <div class="ob-head"><h2 id="ow-h">Public owners we serve</h2><p>Representative public and institutional clients, with featured work.</p></div>
     <div class="ow-grid" id="ow-grid"></div>
+    </div>
   </div>
 </aside>
 <footer><div class="wrap"><span>© <span id="yr">2026</span> Stearn-Joglekar, Ltd.</span><span>Illinois Corporation Founded in 1990</span></div></footer>
