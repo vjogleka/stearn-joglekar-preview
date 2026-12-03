@@ -121,6 +121,9 @@ body:not(.ready) .cap .clip>span{transform:translateY(105%);opacity:0}
 .cap-fig b{font-size:22px;font-weight:800;color:var(--on-dark);letter-spacing:-.01em;margin-right:8px}
 .cap-cta{display:inline-flex;align-items:center;gap:10px;font-weight:600;color:var(--on-dark);text-decoration:none;border-bottom:2px solid var(--brass);padding-bottom:3px}
 .cap-cta svg{transition:transform .4s var(--ease)}
+.hero-talk{display:inline-block;padding:9px 16px;border:1.5px solid rgba(205,179,128,.7);color:var(--on-dark);font-size:14px;font-weight:600;text-decoration:none;transition:background .3s,color .3s,border-color .3s,opacity .8s .6s}
+body:not(.ready) .hero-talk{opacity:0}
+.hero-talk:hover,.hero-talk:focus-visible{background:var(--brass);border-color:var(--brass);color:var(--petrol)}
 .cap-cta:hover svg{transform:translateX(4px)}
 .ctrl{display:grid;justify-items:end;gap:14px}
 .count{white-space:nowrap;font-weight:800;font-size:clamp(26px,2.6vw,40px);font-variant-numeric:tabular-nums;line-height:1;letter-spacing:-.02em}
@@ -144,9 +147,15 @@ body:not(.ready) .ticks button.on::after{animation-play-state:paused}
 .glance div{background:var(--panel);padding:clamp(22px,2.4vw,34px) clamp(20px,2vw,30px) clamp(24px,2.6vw,36px)}
 .glance b{display:block;font-size:clamp(44px,5.4vw,84px);font-weight:800;color:var(--petrol);letter-spacing:-.035em;line-height:1;margin-bottom:16px;font-variant-numeric:tabular-nums}
 .glance span{font-size:15px;line-height:1.45;color:var(--body);display:block;max-width:26ch}
-.creds-line{margin-top:18px;font-size:14px;color:var(--mute)}
+.creds-line{margin-top:4px;font-size:14px;color:var(--mute)}
+.firm-lead .glance{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:clamp(24px,3.5vh,48px)}
+.firm-lead .glance div{padding:clamp(12px,1.6vh,20px) clamp(14px,1.4vw,20px)}
+.firm-lead .glance b{font-size:clamp(30px,3vw,52px);margin-bottom:6px}
+.firm.screen{padding-bottom:clamp(28px,4vh,60px)}
+.firm .firm-copy{gap:12px}
+.firm-lead .glance span{font-size:14px}
 
-.expand{position:relative;height:220vh;background:var(--paper)}
+.expand{position:relative;height:160vh;background:var(--paper)}
 .expand-pin{position:sticky;top:0;height:100vh;overflow:hidden;display:grid;place-items:center}
 .expand-img{position:absolute;inset:0;clip-path:inset(14vh 22vw 14vh 22vw);will-change:clip-path}
 .expand-img img{width:100%;height:100%;object-fit:cover;transform:scale(1.18);will-change:transform}
@@ -338,9 +347,6 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px 24px;flex-wrap:
 .screen{min-height:100svh;scroll-snap-align:start;display:flex;flex-direction:column;justify-content:center;padding-top:calc(var(--hdr) + clamp(24px,5vh,64px));padding-bottom:clamp(40px,7vh,90px)}
 .screen.tall{justify-content:flex-start}
 .hero,.expand,.services{scroll-snap-align:start}
-.glance-s .glance{margin-top:clamp(28px,4vh,56px)}
-.glance-s .glance b{font-size:clamp(52px,7vw,120px)}
-.glance-s .glance span{font-size:16px}
 .sv-grid{min-height:100svh}
 .sv-body{display:flex;flex-direction:column;justify-content:center;padding-top:calc(var(--hdr) + clamp(24px,5vh,64px))}
 .more-wrap{display:flex;justify-content:center;margin-top:clamp(36px,4vw,56px)}
@@ -424,10 +430,6 @@ body.sheet-open #dots,body:not(.ready) #dots{opacity:0;pointer-events:none}
   .sv-body{padding-top:56px}
   .sv-grid{min-height:0}
   .cap-name{font-size:clamp(36px,10.5vw,48px)}
-  .glance-s .glance{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:10px}
-  .glance-s .glance div{padding:18px 16px 20px}
-  .glance-s .glance b{font-size:clamp(38px,12vw,56px);margin-bottom:10px}
-  .glance-s .glance span{font-size:13.5px}
   .ct-big a{font-size:clamp(20px,6.2vw,28px);overflow-wrap:normal}
   .contact .grid-lines{display:none}
   .featured .reel-nav{display:none}
@@ -463,9 +465,9 @@ body.sheet-open #dots,body:not(.ready) #dots{opacity:0;pointer-events:none}
   <a class="brand" href="#top" aria-label="Stearn-Joglekar, Ltd. home"><b>Stearn-Joglekar, Ltd.</b><span>Consulting Structural Engineers</span></a>
   <nav class="nav" aria-label="Main">
     <a href="#firm">Firm</a>
+    <a href="#services">Services</a>
     <a href="#projects">Projects</a>
     <a href="#people">People</a>
-    <a href="#services">Services</a>
     <a href="#contact">Contact</a>
     <a class="tel" href="tel:+13124611800">312-461-1800</a>
     <button class="menu-btn" aria-expanded="false" aria-controls="menu">Menu</button>
@@ -476,9 +478,9 @@ body.sheet-open #dots,body:not(.ready) #dots{opacity:0;pointer-events:none}
   <button class="menu-close">Close</button>
   <ol>
     <li><a href="#firm">Firm</a></li>
+    <li><a href="#services">Services</a></li>
     <li><a href="#projects">Projects</a></li>
     <li><a href="#people">People</a></li>
-    <li><a href="#services">Services</a></li>
     <li><a href="#contact">Contact</a></li>
   </ol>
   <div class="m-foot">
@@ -499,6 +501,7 @@ body.sheet-open #dots,body:not(.ready) #dots{opacity:0;pointer-events:none}
         <div class="cap-meta">
           <span class="clip"><span id="cap-meta">&nbsp;</span></span>
           <span class="clip"><span><a class="cap-cta" id="cap-cta" href="#projects">View project <svg width="18" height="12" viewBox="0 0 18 12" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M0 6h16M11 1l5 5-5 5"/></svg></a></span></span>
+          <a class="hero-talk" href="#contact">Talk to an engineer</a>
         </div>
       </div>
       <div class="ctrl">
@@ -511,24 +514,55 @@ body.sheet-open #dots,body:not(.ready) #dots{opacity:0;pointer-events:none}
   <section class="firm wrap screen" id="firm" data-dot="Firm" aria-labelledby="firm-h">
     <div class="chap"><span class="lab">Firm profile</span></div>
     <div class="firm-grid">
-      <h2 id="firm-h" class="h2" data-reveal>Structural engineering built on an architect’s understanding of design</h2>
+      <div class="firm-lead">
+        <h2 id="firm-h" class="h2" data-reveal>Structural engineering built on an architect’s understanding of design</h2>
+        <div class="glance" data-reveal aria-label="Firm at a glance">
+          <div><b>1990</b><span>Founded in Chicago by Milind R. Joglekar and Howard C. Stearn</span></div>
+          <div><b>35+</b><span>Years of continuous structural engineering practice</span></div>
+          <div><b>&lt;10</b><span>Engineers, with a principal leading every project</span></div>
+          <div><b>MBE</b><span>Certified by the City of Chicago and the State of Illinois (CMS)</span></div>
+        </div>
+      </div>
       <div class="firm-copy" data-reveal>
         <p>Stearn-Joglekar, Ltd. is a consulting structural engineering firm established in 1990, providing structural design services for commercial, institutional, higher education, industrial, infrastructure, retail, and mid- to high-rise residential projects. While the majority of our work involves new construction, we are equally recognized for our expertise in complex renovations, adaptive reuse, and Historic Landmark restoration projects throughout the Chicago region.</p>
         <p>Our practice is built on the integration of architectural understanding with structural engineering excellence. With backgrounds in both architecture and structural engineering, we work closely with architects and owners to develop structural solutions that support the design vision while remaining efficient, constructible, and economical.</p>
         <p>Stearn-Joglekar, Ltd. is a Licensed Professional Design Firm in the State of Illinois and a Certified Minority Business Enterprise (MBE) with the City of Chicago and the State of Illinois. Our portfolio includes award-winning projects for the Chicago Park District, the Chicago Transit Authority, public libraries, K-12 and higher education facilities, medical institutions, Chicago Public Schools, sports facilities, zoos and animal habitats, and Historic Landmark buildings.</p>
+        <p class="creds-line">Also: Capital Development Board pre-approved · Licensed Professional Design Firm, State of Illinois</p>
       </div>
     </div>
   </section>
 
-  <section class="glance-s wrap screen" id="glance" data-dot="At a glance" aria-labelledby="gl-h">
-    <h2 id="gl-h" class="h2">Firm at a Glance</h2>
-    <div class="glance" data-reveal>
-      <div><b>1990</b><span>Founded in Chicago by Milind R. Joglekar and Howard C. Stearn</span></div>
-      <div><b>35+</b><span>Years of continuous structural engineering practice</span></div>
-      <div><b>&lt;10</b><span>Engineers, with a principal leading every project</span></div>
-      <div><b>MBE</b><span>Certified by the City of Chicago and the State of Illinois (CMS)</span></div>
+  <section class="services dark" id="services" data-dot="Services" data-tone="dark" aria-labelledby="sv-h">
+    <div class="sv-grid">
+      <figure class="sv-media"><img data-from="dearborn-tower:1" alt="Dearborn Tower, an adaptive reuse of a historic 12-story cold storage building with seven new cast-in-place concrete floors" loading="lazy"><figcaption>Dearborn Tower · Chicago, Illinois</figcaption></figure>
+      <div class="sv-body">
+        <h2 id="sv-h" class="h2" data-reveal>Services</h2>
+        <div class="sv-groups">
+        <div class="sv-group" data-reveal>
+          <h3>Complete structural engineering services</h3>
+          <ol>
+            <li><span>01</span>Conceptual planning and feasibility</li>
+            <li><span>02</span>Design development</li>
+            <li><span>03</span>Construction documents</li>
+            <li><span>04</span>Architectural coordination</li>
+            <li><span>05</span>Construction administration</li>
+          </ol>
+        </div>
+        <div class="sv-group" data-reveal>
+          <h3>Specialized structural engineering services</h3>
+          <ul>
+            <li><span aria-hidden="true"></span>Structural design review</li>
+            <li><span aria-hidden="true"></span>Value engineering</li>
+            <li><span aria-hidden="true"></span>Analysis and review of existing structures</li>
+            <li><span aria-hidden="true"></span>Structural connection design</li>
+            <li><span aria-hidden="true"></span>Structural fabrication drawing review</li>
+            <li><span aria-hidden="true"></span>Structural peer review</li>
+            <li><span aria-hidden="true"></span>Structural inspections</li>
+          </ul>
+        </div>
+        </div>
+      </div>
     </div>
-    <p class="creds-line">Also: Capital Development Board pre-approved · Licensed Professional Design Firm, State of Illinois</p>
   </section>
 
   <section class="expand" data-tone="dark" aria-label="Principal involvement">
@@ -573,38 +607,18 @@ body.sheet-open #dots,body:not(.ready) #dots{opacity:0;pointer-events:none}
   </section>
   <div id="peek" aria-hidden="true"><img alt=""></div>
 
-  <section class="services dark" id="services" data-dot="Services" data-tone="dark" aria-labelledby="sv-h">
-    <div class="sv-grid">
-      <figure class="sv-media"><img data-from="dearborn-tower:1" alt="Dearborn Tower, an adaptive reuse of a historic 12-story cold storage building with seven new cast-in-place concrete floors" loading="lazy"><figcaption>Dearborn Tower · Chicago, Illinois</figcaption></figure>
-      <div class="sv-body">
-        <h2 id="sv-h" class="h2" data-reveal>Services</h2>
-        <div class="sv-groups">
-        <div class="sv-group" data-reveal>
-          <h3>Complete structural engineering services</h3>
-          <ol>
-            <li><span>01</span>Conceptual planning and feasibility</li>
-            <li><span>02</span>Design development</li>
-            <li><span>03</span>Construction documents</li>
-            <li><span>04</span>Architectural coordination</li>
-            <li><span>05</span>Construction administration</li>
-          </ol>
-        </div>
-        <div class="sv-group" data-reveal>
-          <h3>Specialized structural engineering services</h3>
-          <ul>
-            <li><span aria-hidden="true"></span>Structural design review</li>
-            <li><span aria-hidden="true"></span>Value engineering</li>
-            <li><span aria-hidden="true"></span>Analysis and review of existing structures</li>
-            <li><span aria-hidden="true"></span>Structural connection design</li>
-            <li><span aria-hidden="true"></span>Structural fabrication drawing review</li>
-            <li><span aria-hidden="true"></span>Structural peer review</li>
-            <li><span aria-hidden="true"></span>Structural inspections</li>
-          </ul>
-        </div>
-        </div>
+  <aside class="owners-band" aria-label="Collaborators and public owners">
+    <div class="wrap">
+      <div class="ob-sec" id="collaborators">
+        <div class="ob-head"><h2 id="co-h">Collaborators</h2><p>Architects and partners on the projects shown here.</p></div>
+        <p class="names" id="names"></p>
+      </div>
+      <div class="ob-sec">
+      <div class="ob-head"><h2 id="ow-h">Public owners we serve</h2><p>Representative public and institutional clients, with featured work.</p></div>
+      <div class="ow-grid" id="ow-grid"></div>
       </div>
     </div>
-  </section>
+  </aside>
 
   <section class="contact dark screen" id="contact" data-dot="Contact" data-tone="dark" aria-labelledby="ct-h">
     <div class="grid-lines" aria-hidden="true"><i style="left:var(--gut)"></i><b style="left:var(--gut)">A</b><i style="left:50%"></i><b style="left:50%">B</b></div>
@@ -625,18 +639,6 @@ body.sheet-open #dots,body:not(.ready) #dots{opacity:0;pointer-events:none}
     </div>
   </section>
 </main>
-<aside class="owners-band" aria-label="Collaborators and public owners">
-  <div class="wrap">
-    <div class="ob-sec" id="collaborators">
-      <div class="ob-head"><h2 id="co-h">Collaborators</h2><p>Architects and partners on the projects shown here.</p></div>
-      <p class="names" id="names"></p>
-    </div>
-    <div class="ob-sec">
-    <div class="ob-head"><h2 id="ow-h">Public owners we serve</h2><p>Representative public and institutional clients, with featured work.</p></div>
-    <div class="ow-grid" id="ow-grid"></div>
-    </div>
-  </div>
-</aside>
 <footer><div class="wrap"><span>© <span id="yr">2026</span> Stearn-Joglekar, Ltd.</span><span>Illinois Corporation Founded in 1990</span></div></footer>
 
 <div id="sheet" role="dialog" aria-modal="true" aria-labelledby="sh-title">
