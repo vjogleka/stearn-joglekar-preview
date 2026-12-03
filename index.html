@@ -300,7 +300,7 @@ body:not(.ready) .ticks button.on::after{animation-play-state:paused}
 .ct-big a:hover{background-size:100% 2px}
 .ct-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:30px;margin-top:clamp(60px,7vw,110px);padding-top:24px;border-top:1px solid var(--petrol-line);font-size:15px;line-height:1.6;color:var(--on-dark)}
 .ct-grid .lab{display:block;margin-bottom:10px}
-footer{background:#022837;color:var(--on-dark-mute);font-size:13px;padding:22px 0}
+footer{scroll-snap-align:end;background:#022837;color:var(--on-dark-mute);font-size:13px;padding:22px 0}
 footer .wrap{display:flex;justify-content:space-between;gap:12px 24px;flex-wrap:wrap}
 
 /* ---------- Project sheet (deck project page) ---------- */
@@ -338,18 +338,6 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px 24px;flex-wrap:
 .sh-media .sm img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .6s}
 .sh-media .sm img.ok{opacity:1}
 
-/* ---------- Concept controls ---------- */
-#concept{position:fixed;right:16px;bottom:16px;z-index:60;font-size:13px;opacity:0;transform:translateY(12px);pointer-events:none;transition:opacity .4s,transform .4s var(--ease)}
-body.past-hero #concept{opacity:1;transform:none;pointer-events:auto}
-body.sheet-open #concept{opacity:0;pointer-events:none}
-#concept>button{background:var(--petrol);color:var(--on-dark);padding:10px 14px;font-weight:600;display:flex;gap:8px;align-items:center;box-shadow:0 6px 24px rgba(3,40,55,.3)}
-#concept>button i{width:8px;height:8px;background:var(--brass);border-radius:50%}
-.cc-panel{position:absolute;right:0;bottom:calc(100% + 8px);width:290px;background:var(--petrol);color:var(--on-dark);padding:16px;display:none;box-shadow:0 12px 40px rgba(3,40,55,.35)}
-#concept.open .cc-panel{display:grid;gap:12px}
-.cc-panel p{color:var(--on-dark-mute);line-height:1.45}
-.cc-panel label{display:grid;gap:6px;font-weight:600}
-.cc-panel select{font:inherit;background:var(--petrol-2);color:var(--on-dark);border:1px solid var(--petrol-line);padding:8px}
-.cc-panel .cc-btn{background:var(--brass);color:var(--petrol);padding:10px;font-weight:700;text-align:center}
 
 
 /* ---------- Full-screen sections ---------- */
@@ -364,9 +352,6 @@ body.sheet-open #concept{opacity:0;pointer-events:none}
 .more-wrap{display:flex;justify-content:center;margin-top:clamp(36px,4vw,56px)}
 .more{border:1.5px solid var(--petrol);color:var(--petrol);font-weight:700;font-size:15px;padding:16px 26px;min-height:48px;transition:background .3s,color .3s}
 .more:hover{background:var(--petrol);color:var(--on-dark)}
-.fs-btn{display:none;width:36px;height:36px;border:1.5px solid currentColor;border-radius:50%;place-items:center;opacity:.85}
-.fs-btn.ok{display:grid}
-.fs-btn:hover{opacity:1}
 #dots{position:fixed;right:16px;top:50%;transform:translateY(-50%);z-index:45;display:grid;gap:9px;transition:opacity .4s}
 #dots a{width:26px;height:26px;border-radius:50%;border:1.2px solid var(--petrol);display:grid;place-items:center;font-size:10px;font-weight:600;color:var(--petrol);text-decoration:none;background:rgba(255,255,255,.9);opacity:.55;position:relative;transition:opacity .3s,background .3s,color .3s,border-color .3s}
 #dots a:hover,#dots a:focus-visible{opacity:1}
@@ -398,7 +383,6 @@ body.sheet-open #dots,body:not(.ready) #dots{opacity:0;pointer-events:none}
   .sh-media .sm:not(.sm0){display:none}
   .sh-close{position:fixed;top:12px;right:12px;z-index:5;background:rgba(255,255,255,.94);padding:5px 5px 5px 14px;border-radius:999px;box-shadow:0 4px 18px rgba(3,40,55,.18)}
   .sh-top{padding-right:140px}
-  .fs-btn.ok{display:none}
   .tile{grid-column:span 6!important}
   .tile .ti{height:clamp(200px,34vw,360px)!important}
 }
@@ -423,7 +407,6 @@ body.sheet-open #dots,body:not(.ready) #dots{opacity:0;pointer-events:none}
   .expand-img{clip-path:inset(18vh 8vw 18vh 8vw)}
   #sh-facts{grid-template-columns:1fr}
   .ld-foot{font-size:12px}
-  #concept{display:none}
   .fp{flex-basis:78vw}
   .fp .ph{height:min(52vh,104vw)}
   .screen{padding-top:calc(var(--hdr) + 28px)}
@@ -474,7 +457,6 @@ body.sheet-open #dots,body:not(.ready) #dots{opacity:0;pointer-events:none}
     <a href="#people">People</a>
     <a href="#contact">Contact</a>
     <a class="tel" href="tel:+13124611800">312-461-1800</a>
-    <button class="fs-btn" id="fs-btn" aria-label="Full screen" title="Full screen"><svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M1 5V1h4M9 1h4v4M13 9v4H9M5 13H1V9"/></svg></button>
     <button class="menu-btn" aria-expanded="false" aria-controls="menu">Menu</button>
   </nav>
 </header>
@@ -619,7 +601,6 @@ body.sheet-open #dots,body:not(.ready) #dots{opacity:0;pointer-events:none}
     <div class="chap"><span class="bub">C</span><span class="lab">People</span></div>
     <div class="pp-head">
       <h2 id="pp-h" class="h2">People</h2>
-      <p>A principal leads every project, ensuring responsive communication and continuity from concept through construction.</p>
     </div>
     <div id="pp-principals"></div>
     <div class="pp-sub"><span class="lab">Project engineers</span></div>
@@ -667,29 +648,6 @@ body.sheet-open #dots,body:not(.ready) #dots{opacity:0;pointer-events:none}
   <div class="sh-media" id="sh-media"></div>
 </div>
 
-<div id="concept">
-  <div class="cc-panel" id="cc-panel">
-    <p>Concept controls for this proposal draft. It only appears when photos are slow to load; replay it here to try the MIT-licensed thinking-orbs animations.</p>
-    <label>Loader orb
-      <select id="cc-state">
-        <option value="connecting">Connecting (truss)</option>
-        <option value="working">Working (orbits)</option>
-        <option value="searching">Searching (globe)</option>
-        <option value="weaving">Weaving</option>
-        <option value="solving">Solving</option>
-        <option value="composing">Composing</option>
-        <option value="listening">Listening</option>
-        <option value="breathing">Breathing</option>
-        <option value="shaping">Shaping</option>
-      </select>
-    </label>
-    <label>Orb ink
-      <select id="cc-tint"><option value="brass">Brass</option><option value="white">White</option><option value="teal">Teal</option></select>
-    </label>
-    <button class="cc-btn" id="cc-replay">Replay loader</button>
-  </div>
-  <button id="cc-toggle" aria-expanded="false" aria-controls="cc-panel"><i></i>Concept controls</button>
-</div>
 
 <script src="data.js"></script>
 <script>
@@ -1631,7 +1589,7 @@ function makeOrb(canvas, state, tintKey, px) {
 }
 const loader = $('#loader'), pct = $('.ld-pct'), bar = $('.ld-bar'), sheet = $('#sheet');
 let orb = null;
-const settings = { state: store.get('sj-orb') || 'connecting', tint: store.get('sj-tint2') || 'brass' };
+const settings = { state: 'connecting', tint: 'brass' };
 function preload(srcs) {
   let done = 0;
   const set = () => { const v = Math.round(done / srcs.length * 100); pct.textContent = pad(Math.min(99, v)); bar.style.transform = `scaleX(${v / 100})`; };
@@ -1863,7 +1821,6 @@ addEventListener('keydown', e => {
   if (e.key !== 'Escape') return;
   if (sheet.classList.contains('open')) $('#sh-close').click();
   else if (menu.classList.contains('open')) toggleMenu(false);
-  else if ($('#concept').classList.contains('open')) $('#cc-toggle').click();
 });
 
 /* ---------- Section dots ---------- */
@@ -1885,25 +1842,78 @@ addEventListener('scroll', () => requestAnimationFrame(onSection), { passive: tr
 addEventListener('resize', onSection);
 onSection();
 
-/* ---------- Full screen (desktop browsers that allow it) ---------- */
-const fsBtn = $('#fs-btn');
-if (document.fullscreenEnabled) fsBtn.classList.add('ok');
-fsBtn.addEventListener('click', () => {
-  const p = document.fullscreenElement ? document.exitFullscreen() : document.documentElement.requestFullscreen();
-  if (p && p.catch) p.catch(() => fsBtn.classList.remove('ok'));
+
+
+/* ---------- Keyboard: one screen at a time ----------
+   Down / Page Down / Space go to the next section (long sections in screen-sized steps),
+   Up / Page Up / Shift+Space go back, Home / End jump to the ends.
+   On a project page, Left / Right step to the previous / next project. */
+function stops() {
+  const vh = innerHeight, ys = [0];
+  [...$$('main > section'), $('.owners-band')].forEach(el => {
+    if (!el) return;
+    const top = Math.round(el.getBoundingClientRect().top + scrollY), h = el.offsetHeight;
+    ys.push(top);
+    if (h > vh * 1.15) {
+      const last = top + h - vh, step = Math.round(vh * 0.85);
+      for (let y = top + step; y < last - vh * 0.25; y += step) ys.push(y);
+      ys.push(last);
+    }
+  });
+  ys.push(document.documentElement.scrollHeight - vh);
+  return [...new Set(ys)].sort((a, b) => a - b);
+}
+/* Keyboard scrolls use their own short animation, with scroll-snapping paused until they land,
+   so the browser's snapping can never pull the page off target. */
+const rootEl = document.documentElement;
+let anim = null;
+function release() { setTimeout(() => { if (!anim) { rootEl.style.scrollSnapType = ''; rootEl.style.scrollBehavior = ''; } }, 120); }
+function stopAnim() { if (anim) { cancelAnimationFrame(anim.raf); anim = null; release(); } }
+function goTo(y) {
+  y = Math.max(0, Math.min(Math.round(y), rootEl.scrollHeight - innerHeight));
+  if (anim) cancelAnimationFrame(anim.raf);
+  rootEl.style.scrollSnapType = 'none'; rootEl.style.scrollBehavior = 'auto';
+  if (reduced) { scrollTo(0, y); anim = null; release(); return; }
+  const y0 = scrollY, d = y - y0, t0 = performance.now(), dur = Math.min(850, 360 + Math.abs(d) * 0.3);
+  anim = { y, raf: 0 };
+  const step = now => {
+    const k = Math.min(1, (now - t0) / dur), e = 1 - Math.pow(1 - k, 3);
+    scrollTo(0, y0 + d * e);
+    if (k < 1) anim.raf = requestAnimationFrame(step); else { anim = null; release(); }
+  };
+  anim.raf = requestAnimationFrame(step);
+}
+addEventListener('wheel', stopAnim, { passive: true });
+addEventListener('touchstart', stopAnim, { passive: true });
+function goStop(dir) {
+  const ys = stops(), y = anim ? anim.y : scrollY;
+  const t = dir > 0 ? ys.find(v => v > y + 8) : [...ys].reverse().find(v => v < y - 8);
+  if (t !== undefined) goTo(t);
+}
+addEventListener('keydown', e => {
+  if (e.defaultPrevented || e.altKey || e.ctrlKey || e.metaKey) return;
+  const t = e.target;
+  if (t && (/^(input|textarea|select)$/i.test(t.tagName) || t.isContentEditable)) return;
+  if (sheet.classList.contains('open')) {
+    if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') {
+      const a = $$('#sh-pn a')[e.key === 'ArrowRight' ? 1 : 0];
+      if (a) { e.preventDefault(); location.hash = a.getAttribute('href'); }
+    }
+    return;
+  }
+  if (menu.classList.contains('open') || !document.body.classList.contains('ready')) return;
+  const onControl = t && t.closest && t.closest('a,button');
+  let dir = 0;
+  if (e.key === 'ArrowDown' || e.key === 'PageDown' || (e.key === ' ' && !e.shiftKey && !onControl)) dir = 1;
+  else if (e.key === 'ArrowUp' || e.key === 'PageUp' || (e.key === ' ' && e.shiftKey && !onControl)) dir = -1;
+  else if (e.key === 'Home') { e.preventDefault(); goTo(0); return; }
+  else if (e.key === 'End') { e.preventDefault(); goTo(document.documentElement.scrollHeight - innerHeight); return; }
+  if (dir) { e.preventDefault(); goStop(dir); }
 });
-document.addEventListener('fullscreenchange', () => fsBtn.setAttribute('aria-label', document.fullscreenElement ? 'Exit full screen' : 'Full screen'));
 
 const revealObs = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); revealObs.unobserve(e.target); } }), { rootMargin: '0px 0px -8% 0px' });
 $$('[data-reveal]').forEach(el => revealObs.observe(el));
 
-/* ---------- Concept controls ---------- */
-const cc = $('#concept'), ccT = $('#cc-toggle');
-ccT.onclick = () => { const o = !cc.classList.contains('open'); cc.classList.toggle('open', o); ccT.setAttribute('aria-expanded', o); };
-$('#cc-state').value = settings.state; $('#cc-tint').value = settings.tint;
-$('#cc-state').onchange = e => { settings.state = e.target.value; store.set('sj-orb', settings.state); };
-$('#cc-tint').onchange = e => { settings.tint = e.target.value; store.set('sj-tint2', settings.tint); };
-$('#cc-replay').onclick = () => { cc.classList.remove('open'); ccT.setAttribute('aria-expanded', false); scrollTo({ top: 0 }); runLoader(true); };
 
 $('#yr').textContent = new Date().getFullYear();
 runLoader(false).then(route);
