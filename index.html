@@ -20,10 +20,10 @@
 <link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:ital,wght@0,300..900;1,300..900&display=swap" rel="stylesheet">
 <style>
 /* VOICE: the firm's 2026 Statement of Qualifications, built as a website. Calm, exact, senior.
-   IDEA: a structural drawing set. Grid lines with lettered bubbles organise every section.
+   IDEA: a structural drawing set. Grid lines frame the loader; sections use tracked labels and bold titles.
    PICTURE: full-bleed project photography, one decisive image per view.
    COLOUR and TYPE: petrol #033649 grounds, teal #036564 and brass #CDB380 accents; Libre Franklin (Franklin Gothic revival).
-   LAYOUT: deck page grammar: bubble + tracked label, bold title, key figure, two-column facts. */
+   LAYOUT: deck page grammar: tracked label, bold title, key figure, two-column facts. */
 :root{
   --petrol:#033649;--petrol-2:#0a4357;--petrol-line:#1f5568;
   --teal:#036564;--brass:#CDB380;--brass-dim:#a89466;
@@ -52,8 +52,6 @@ ul,ol{padding:0;list-style:none}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .lab{font-size:12px;font-weight:500;letter-spacing:.2em;text-transform:uppercase;color:var(--teal);line-height:1.4}
 .dark .lab{color:var(--brass)}
-.bub{flex:0 0 auto;width:40px;height:40px;border-radius:50%;border:1.5px solid currentColor;display:inline-grid;place-items:center;font-size:13px;font-weight:600;letter-spacing:.02em;font-variant-numeric:tabular-nums;line-height:1}
-.bub.sm{width:30px;height:30px;font-size:11px;border-width:1.2px}
 .chap{display:flex;align-items:center;gap:14px;color:var(--ink)}
 .dark .chap{color:var(--brass)}
 .chap .lab{color:inherit}
@@ -492,7 +490,7 @@ body.sheet-open #dots,body:not(.ready) #dots{opacity:0;pointer-events:none}
 
 <nav id="dots" aria-label="Sections"></nav>
 <main id="main">
-  <section class="hero" id="top" data-dot="Start" data-letter="●" data-tone="dark" aria-roledescription="carousel" aria-label="Featured projects">
+  <section class="hero" id="top" data-dot="Start" data-tone="dark" aria-roledescription="carousel" aria-label="Featured projects">
     <div id="slides"></div>
     <div class="cap" id="cap">
       <div>
@@ -510,8 +508,8 @@ body.sheet-open #dots,body:not(.ready) #dots{opacity:0;pointer-events:none}
     </div>
   </section>
 
-  <section class="firm wrap screen" id="firm" data-dot="Firm" data-letter="A" aria-labelledby="firm-h">
-    <div class="chap"><span class="bub">A</span><span class="lab">Firm profile</span></div>
+  <section class="firm wrap screen" id="firm" data-dot="Firm" aria-labelledby="firm-h">
+    <div class="chap"><span class="lab">Firm profile</span></div>
     <div class="firm-grid">
       <h2 id="firm-h" class="h2" data-reveal>Structural engineering built on an architect’s understanding of design</h2>
       <div class="firm-copy" data-reveal>
@@ -522,9 +520,8 @@ body.sheet-open #dots,body:not(.ready) #dots{opacity:0;pointer-events:none}
     </div>
   </section>
 
-  <section class="glance-s wrap screen" id="glance" data-dot="At a glance" data-letter="A" aria-labelledby="gl-h">
-    <div class="chap"><span class="bub">A</span><span class="lab">Firm at a glance</span></div>
-    <h2 id="gl-h" class="h2" style="margin-top:22px">Firm at a Glance</h2>
+  <section class="glance-s wrap screen" id="glance" data-dot="At a glance" aria-labelledby="gl-h">
+    <h2 id="gl-h" class="h2">Firm at a Glance</h2>
     <div class="glance" data-reveal>
       <div><b>1990</b><span>Founded in Chicago by Milind R. Joglekar and Howard C. Stearn</span></div>
       <div><b>35+</b><span>Years of continuous structural engineering practice</span></div>
@@ -545,9 +542,8 @@ body.sheet-open #dots,body:not(.ready) #dots{opacity:0;pointer-events:none}
     </div>
   </section>
 
-  <section class="featured screen" id="projects" data-dot="Selected projects" data-letter="B" aria-labelledby="fp-h">
+  <section class="featured screen" id="projects" data-dot="Selected projects" aria-labelledby="fp-h">
     <div class="wrap">
-      <div class="chap"><span class="bub">B</span><span class="lab">Selected projects</span></div>
       <div class="sec-head">
         <div><h2 id="fp-h" class="h2">Selected Projects</h2><p id="fp-sub">Featured projects for public, institutional and private owners.</p></div>
         <div class="reel-nav"><button id="reel-prev" aria-label="Previous projects"><svg width="18" height="12" viewBox="0 0 18 12" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M18 6H2M7 1L2 6l5 5"/></svg></button><button id="reel-next" aria-label="Next projects"><svg width="18" height="12" viewBox="0 0 18 12" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M0 6h16M11 1l5 5-5 5"/></svg></button></div>
@@ -556,16 +552,15 @@ body.sheet-open #dots,body:not(.ready) #dots{opacity:0;pointer-events:none}
     <div class="reel" id="reel" tabindex="0" aria-label="Selected projects, scroll sideways"></div>
   </section>
 
-  <section class="people wrap screen" id="people" data-dot="People" data-letter="C" aria-labelledby="pp-h">
-    <div class="chap"><span class="bub">C</span><span class="lab">People</span></div>
+  <section class="people wrap screen" id="people" data-dot="People" aria-labelledby="pp-h">
     <div class="pp-head">
       <h2 id="pp-h" class="h2">People</h2>
     </div>
     <div class="pp-all" id="pp-all"></div>
   </section>
 
-  <section class="archive wrap screen tall" id="all-projects" data-dot="All projects" data-letter="B" aria-labelledby="pj-h">
-    <div class="chap"><span class="bub sm">B</span><span class="lab">Project index</span></div>
+  <section class="archive wrap screen tall" id="all-projects" data-dot="All projects" aria-labelledby="pj-h">
+    <div class="chap"><span class="lab">Project index</span></div>
     <div class="pj-head">
       <h2 id="pj-h" class="h2">All Projects<sup id="pj-count">81</sup></h2>
       <div class="views" role="group" aria-label="Project view">
@@ -578,11 +573,10 @@ body.sheet-open #dots,body:not(.ready) #dots{opacity:0;pointer-events:none}
   </section>
   <div id="peek" aria-hidden="true"><img alt=""></div>
 
-  <section class="services dark" id="services" data-dot="Services" data-letter="A" data-tone="dark" aria-labelledby="sv-h">
+  <section class="services dark" id="services" data-dot="Services" data-tone="dark" aria-labelledby="sv-h">
     <div class="sv-grid">
       <figure class="sv-media"><img data-from="dearborn-tower:1" alt="Dearborn Tower, an adaptive reuse of a historic 12-story cold storage building with seven new cast-in-place concrete floors" loading="lazy"><figcaption>Dearborn Tower · Chicago, Illinois</figcaption></figure>
       <div class="sv-body">
-        <div class="chap"><span class="bub">A</span><span class="lab">Services</span></div>
         <h2 id="sv-h" class="h2" data-reveal>Services</h2>
         <div class="sv-groups">
         <div class="sv-group" data-reveal>
@@ -612,10 +606,10 @@ body.sheet-open #dots,body:not(.ready) #dots{opacity:0;pointer-events:none}
     </div>
   </section>
 
-  <section class="contact dark screen" id="contact" data-dot="Contact" data-letter="D" data-tone="dark" aria-labelledby="ct-h">
+  <section class="contact dark screen" id="contact" data-dot="Contact" data-tone="dark" aria-labelledby="ct-h">
     <div class="grid-lines" aria-hidden="true"><i style="left:var(--gut)"></i><b style="left:var(--gut)">A</b><i style="left:50%"></i><b style="left:50%">B</b></div>
     <div class="wrap">
-      <div class="chap"><span class="bub">D</span><h2 class="lab" id="ct-h">Contact</h2></div>
+      <div class="chap"><h2 class="lab" id="ct-h">Contact</h2></div>
       <p class="ct-name" data-reveal>Stearn-Joglekar, Ltd.</p>
       <p class="ct-sub">Consulting Structural Engineers</p>
       <div class="ct-big" data-reveal>
