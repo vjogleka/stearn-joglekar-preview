@@ -74,6 +74,7 @@ ul,ol{padding:0;list-style:none}
 .ld-word{font-size:clamp(24px,3vw,34px);font-weight:800;color:var(--on-dark);letter-spacing:-.015em;line-height:1.05}
 .ld-sub{margin-top:10px;font-size:15px;color:var(--brass)}
 .ld-foot{position:absolute;z-index:1;left:calc(var(--gut) + 18px);right:var(--gut);bottom:28px;display:flex;justify-content:space-between;align-items:end;gap:20px;font-size:13px;line-height:1.6}
+.ld-pct-u{font-weight:600;font-size:clamp(18px,2vw,28px);color:var(--brass);margin-left:4px;vertical-align:top}
 .ld-pct{font-weight:800;font-size:clamp(44px,6vw,84px);line-height:.8;color:var(--on-dark);font-variant-numeric:tabular-nums;letter-spacing:-.03em}
 .ld-bar{position:absolute;left:0;bottom:0;height:3px;width:100%;background:var(--brass);transform-origin:left;transform:scaleX(0);transition:transform .5s var(--ease);z-index:2}
 
@@ -97,7 +98,6 @@ body.over-hero .nav a::after{background:var(--brass)}
 #menu li{border-top:1px solid var(--petrol-line)}
 #menu li:last-child{border-bottom:1px solid var(--petrol-line)}
 #menu li a{display:flex;align-items:center;gap:18px;text-decoration:none;padding:12px 0;font-weight:800;font-size:clamp(36px,10vw,72px);letter-spacing:-.025em;line-height:1.05;color:var(--on-dark)}
-#menu li a .bub{color:var(--brass)}
 #menu .m-foot{display:grid;gap:4px;font-size:15px}
 #menu .m-foot a{color:var(--on-dark);text-decoration:none;font-weight:600}
 .menu-close{position:absolute;top:0;right:var(--gut);height:var(--hdr);font-size:13px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--on-dark)}
@@ -114,12 +114,10 @@ body:not(.ready) .slide.active img{animation-play-state:paused}
 .cap{position:absolute;z-index:3;left:var(--gut);right:var(--gut);bottom:clamp(28px,5vh,56px);display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:end}
 .cap .clip{overflow:hidden;display:block}
 .cap .clip>span{display:block;transition:transform .9s var(--ease),opacity .6s var(--ease)}
-.cap .clip>span.bub{display:grid}
 .cap.out .clip>span{transform:translateY(105%);opacity:0;transition-duration:.35s;transition-timing-function:ease-in}
 body:not(.ready) .cap .clip>span{transform:translateY(105%);opacity:0}
 .cap-top{display:flex;align-items:center;gap:12px;color:var(--brass);margin-bottom:16px}
 .cap-top .lab{color:#e6d3a8;font-weight:600}
-.cap-top .bub{color:#e6d3a8;border-width:1.5px}
 .cap-name{font-size:clamp(40px,6.4vw,108px);font-weight:800;line-height:.98;letter-spacing:-.03em;max-width:17ch;text-wrap:balance}
 .cap-meta{margin-top:18px;display:flex;flex-wrap:wrap;align-items:baseline;gap:10px 30px;font-size:16px;color:var(--on-dark-mute)}
 .cap-fig b{font-size:22px;font-weight:800;color:var(--on-dark);letter-spacing:-.01em;margin-right:8px}
@@ -204,19 +202,18 @@ body:not(.ready) .ticks button.on::after{animation-play-state:paused}
 .tile img{width:100%;height:100%;object-fit:cover;transition:transform 1s var(--ease)}
 .tile:hover img,.tile:focus-visible img{transform:scale(1.045)}
 .tile .star{position:absolute;left:12px;top:12px;background:var(--petrol);color:var(--brass);font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;padding:6px 9px}
-.tile .tc{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 14px;padding-top:12px;align-items:start}
-.tile .tc .n{font-size:13px;color:var(--mute);font-variant-numeric:tabular-nums;padding-top:3px}
+.tile .tc{display:grid;grid-template-columns:minmax(0,1fr);gap:4px 14px;padding-top:12px;align-items:start}
 .tile .tn{display:block;font-size:clamp(18px,1.45vw,22px);font-weight:700;line-height:1.2;letter-spacing:-.01em;color:var(--ink);transition:color .3s}
 .tile:hover .tn{color:var(--teal)}
-.tile .tm{grid-column:2;font-size:14px;color:var(--mute)}
+.tile .tm{font-size:14px;color:var(--mute)}
 .list{border-top:1px solid var(--petrol)}
-.row{display:grid;grid-template-columns:56px minmax(0,1.6fr) minmax(0,.8fr) minmax(0,.8fr) minmax(0,.6fr);gap:18px;align-items:baseline;padding:20px 4px;border-bottom:1px solid var(--line);text-decoration:none;transition:background .25s}
+.row{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,.8fr) minmax(0,.8fr) minmax(0,.6fr);gap:18px;align-items:baseline;padding:20px 4px;border-bottom:1px solid var(--line);text-decoration:none;transition:background .25s}
 .row:hover,.row:focus-visible{background:var(--panel)}
-.row .n{font-size:13px;color:var(--mute);font-variant-numeric:tabular-nums}
 .row .rn{font-size:clamp(19px,1.8vw,27px);font-weight:700;letter-spacing:-.015em;line-height:1.18;color:var(--ink);transition:color .3s}
 .row:hover .rn{color:var(--teal)}
 .row .c{font-size:14px;color:var(--mute)}
 .row .c.fig{color:var(--petrol);font-weight:700;text-align:right;white-space:nowrap}
+.row .c.fig small{display:block;white-space:normal;font-size:12px;font-weight:400;color:var(--mute);line-height:1.3;margin-top:2px}
 #peek{position:fixed;left:0;top:0;z-index:40;width:300px;aspect-ratio:4/3;pointer-events:none;opacity:0;transform:translate3d(-999px,0,0);transition:opacity .25s;overflow:hidden;background:var(--panel)}
 #peek.on{opacity:1}
 #peek img{width:100%;height:100%;object-fit:cover}
@@ -254,10 +251,10 @@ body:not(.ready) .ticks button.on::after{animation-play-state:paused}
 .sv-body .h2{margin-top:22px}
 .sv-group{margin-top:clamp(26px,4.5vh,60px)}
 .sv-group h3{min-height:2.5em;align-items:flex-start!important;font-size:clamp(18px,1.45vw,22px);font-weight:700;color:var(--on-dark);letter-spacing:-.01em;margin-bottom:16px;display:flex;justify-content:space-between;align-items:center;gap:16px}
-.sv-group h3 .bub{color:var(--brass)}
-.sv-group ol{border-top:1px solid var(--petrol-line)}
+.sv-group ol,.sv-group ul{border-top:1px solid var(--petrol-line)}
 .sv-group li{display:grid;grid-template-columns:40px minmax(0,1fr);padding:clamp(9px,1.3vh,14px) 0;border-bottom:1px solid var(--petrol-line);font-size:clamp(16px,1.25vw,20px);line-height:1.35;color:var(--on-dark)}
 .sv-group li span{color:var(--brass);font-size:13px;font-variant-numeric:tabular-nums;padding-top:4px}
+.sv-group ul li span::before{content:"";display:block;width:7px;height:7px;background:currentColor;margin-top:5px}
 
 /* ---------- C. People ---------- */
 .people{padding-block:clamp(90px,10vw,160px)}
@@ -382,7 +379,7 @@ body.sheet-open #dots,body:not(.ready) #dots{opacity:0;pointer-events:none}
   .ow-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
   .sv-grid{grid-template-columns:1fr}
   .sv-media{position:relative;height:38vh}
-  .row{grid-template-columns:44px minmax(0,1.6fr) minmax(0,1fr)}
+  .row{grid-template-columns:minmax(0,1.6fr) minmax(0,1fr)}
   .row .c.lb,.row .c.fig{display:none}
   .ct-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
   #sheet{grid-template-columns:1fr;grid-template-rows:44vh minmax(0,1fr)}
@@ -417,7 +414,7 @@ body.sheet-open #dots,body:not(.ready) #dots{opacity:0;pointer-events:none}
   .person img{filter:none}
   .person .pn{padding-top:0;align-items:center}
   .person .p-h,.person.principal .p-h{font-size:17px;font-weight:700}
-  .row{grid-template-columns:36px minmax(0,1fr)}
+  .row{grid-template-columns:minmax(0,1fr)}
   .row .c{display:none}
   .views{display:none}
   .names span{white-space:normal}
@@ -462,7 +459,7 @@ body.sheet-open #dots,body:not(.ready) #dots{opacity:0;pointer-events:none}
   </div>
   <div class="ld-foot">
     <span>Chicago, Illinois · Established 1990<br>City of Chicago and State of Illinois Certified MBE</span>
-    <span class="ld-pct" aria-hidden="true">00</span>
+    <span aria-hidden="true"><span class="ld-pct">00</span><span class="ld-pct-u">%</span></span>
   </div>
   <div class="ld-bar"></div>
 </div>
@@ -483,11 +480,11 @@ body.sheet-open #dots,body:not(.ready) #dots{opacity:0;pointer-events:none}
 <div id="menu" class="dark" aria-label="Menu" role="dialog" aria-modal="true">
   <button class="menu-close">Close</button>
   <ol>
-    <li><a href="#firm"><span class="bub sm">A</span>Firm</a></li>
-    <li><a href="#projects"><span class="bub sm">B</span>Projects</a></li>
-    <li><a href="#services"><span class="bub sm">A</span>Services</a></li>
-    <li><a href="#people"><span class="bub sm">C</span>People</a></li>
-    <li><a href="#contact"><span class="bub sm">D</span>Contact</a></li>
+    <li><a href="#firm">Firm</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#people">People</a></li>
+    <li><a href="#contact">Contact</a></li>
   </ol>
   <div class="m-foot">
     <span>223 W. Jackson Blvd., Suite 1110, Chicago, Illinois 60606</span>
@@ -502,7 +499,7 @@ body.sheet-open #dots,body:not(.ready) #dots{opacity:0;pointer-events:none}
     <div id="slides"></div>
     <div class="cap" id="cap">
       <div>
-        <div class="cap-top"><span class="clip"><span class="bub sm" id="cap-n">01</span></span><span class="clip"><span class="lab" id="cap-sec">&nbsp;</span></span></div>
+        <div class="cap-top"><span class="clip"><span class="lab" id="cap-sec">&nbsp;</span></span></div>
         <h1 class="cap-name"><span class="clip"><span id="cap-name">&nbsp;</span></span></h1>
         <div class="cap-meta">
           <span class="clip"><span id="cap-meta">&nbsp;</span></span>
@@ -592,7 +589,7 @@ body.sheet-open #dots,body:not(.ready) #dots{opacity:0;pointer-events:none}
         <h2 id="sv-h" class="h2" data-reveal>Services</h2>
         <div class="sv-groups">
         <div class="sv-group" data-reveal>
-          <h3>Complete structural engineering services <span class="bub sm">05</span></h3>
+          <h3>Complete structural engineering services</h3>
           <ol>
             <li><span>01</span>Conceptual planning and feasibility</li>
             <li><span>02</span>Design development</li>
@@ -602,16 +599,16 @@ body.sheet-open #dots,body:not(.ready) #dots{opacity:0;pointer-events:none}
           </ol>
         </div>
         <div class="sv-group" data-reveal>
-          <h3>Specialized structural engineering services <span class="bub sm">07</span></h3>
-          <ol>
-            <li><span>01</span>Structural design review</li>
-            <li><span>02</span>Value engineering</li>
-            <li><span>03</span>Analysis and review of existing structures</li>
-            <li><span>04</span>Structural connection design</li>
-            <li><span>05</span>Structural fabrication drawing review</li>
-            <li><span>06</span>Structural peer review</li>
-            <li><span>07</span>Structural inspections</li>
-          </ol>
+          <h3>Specialized structural engineering services</h3>
+          <ul>
+            <li><span aria-hidden="true"></span>Structural design review</li>
+            <li><span aria-hidden="true"></span>Value engineering</li>
+            <li><span aria-hidden="true"></span>Analysis and review of existing structures</li>
+            <li><span aria-hidden="true"></span>Structural connection design</li>
+            <li><span aria-hidden="true"></span>Structural fabrication drawing review</li>
+            <li><span aria-hidden="true"></span>Structural peer review</li>
+            <li><span aria-hidden="true"></span>Structural inspections</li>
+          </ul>
         </div>
         </div>
       </div>
@@ -655,7 +652,7 @@ body.sheet-open #dots,body:not(.ready) #dots{opacity:0;pointer-events:none}
 
 <div id="sheet" role="dialog" aria-modal="true" aria-labelledby="sh-title">
   <div class="sh-body">
-    <div class="sh-top"><span class="sh-tag"><span class="bub sm" id="sh-n">01</span><span class="lab" id="sh-sec"></span></span><button class="sh-close" id="sh-close">Close <i><svg width="12" height="12" viewBox="0 0 12 12" stroke="currentColor" stroke-width="1.8"><path d="M1 1l10 10M11 1L1 11"/></svg></i></button></div>
+    <div class="sh-top"><span class="sh-tag"><span class="lab" id="sh-sec"></span></span><button class="sh-close" id="sh-close">Close <i><svg width="12" height="12" viewBox="0 0 12 12" stroke="currentColor" stroke-width="1.8"><path d="M1 1l10 10M11 1L1 11"/></svg></i></button></div>
     <h2 id="sh-title"></h2>
     <p class="sh-loc" id="sh-loc"></p>
     <div class="sh-fig" id="sh-fig"></div>
@@ -1654,7 +1651,6 @@ let cur = 0, timer = 0;
 function setCaption(i, animate) {
   const p = byId[HERO[i][0]];
   const apply = () => {
-    $('#cap-n').textContent = pad(p.featured);
     $('#cap-sec').textContent = p.label;
     $('#cap-name').textContent = p.name;
     $('#cap-meta').innerHTML = `${esc(p.loc)}${p.fig ? `<span class="cap-fig" style="margin-left:24px"><b>${esc(p.fig)}</b>${esc(p.unit)}</span>` : ''}`;
@@ -1708,7 +1704,7 @@ onScroll();
 /* ---------- Selected projects reel ---------- */
 const reel = $('#reel');
 $('#fp-sub').textContent = `${FEAT.length} featured projects for public, institutional and private owners.`;
-reel.innerHTML = FEAT.map(p => `<a class="fp" href="#p-${esc(p.id)}"><span class="ph"><img src="${esc(p.imgs[0])}" alt="${esc(p.name)}" loading="lazy"></span><span class="fp-top"><span class="bub sm">${pad(p.featured)}</span><span class="lab">${esc(p.label)}</span></span><span class="fp-name">${esc(p.name)}</span><span class="fp-loc">${esc(p.loc)}</span><span class="fp-fig">${p.fig ? `<b>${esc(p.fig)}</b>${esc(p.unit)}` : esc(fact(p, 'Architect'))}</span></a>`).join('');
+reel.innerHTML = FEAT.map(p => `<a class="fp" href="#p-${esc(p.id)}"><span class="ph"><img src="${esc(p.imgs[0])}" alt="${esc(p.name)}" loading="lazy"></span><span class="fp-top"><span class="lab">${esc(p.label)}</span></span><span class="fp-name">${esc(p.name)}</span><span class="fp-loc">${esc(p.loc)}</span><span class="fp-fig">${p.fig ? `<b>${esc(p.fig)}</b>${esc(p.unit)}` : esc(fact(p, 'Architect'))}</span></a>`).join('');
 const step = () => reel.querySelector('.fp').getBoundingClientRect().width + 20;
 $('#reel-prev').onclick = () => reel.scrollBy({ left: -step(), behavior: reduced ? 'auto' : 'smooth' });
 $('#reel-next').onclick = () => reel.scrollBy({ left: step(), behavior: reduced ? 'auto' : 'smooth' });
@@ -1740,10 +1736,10 @@ function render() {
       const shown = showAll ? list : list.slice(0, LIMIT);
       out.innerHTML = `<div class="grid">${shown.map((p, i) => {
         const [span, size] = PATTERN[i % PATTERN.length];
-        return `<a class="tile ${size}" style="--span:${span}" href="#p-${esc(p.id)}"><span class="ti"><img src="${esc(p.imgs[0])}" alt="${esc(p.name)}" loading="lazy">${p.featured ? '<span class="star">Featured</span>' : ''}</span><span class="tc"><span class="n">${pad(i + 1)}</span><span class="tn">${esc(p.name)}</span><span class="tm">${esc(p.loc)} · ${esc(p.label)}</span></span></a>`;
+        return `<a class="tile ${size}" style="--span:${span}" href="#p-${esc(p.id)}"><span class="ti"><img src="${esc(p.imgs[0])}" alt="${esc(p.name)}" loading="lazy">${p.featured ? '<span class="star">Featured</span>' : ''}</span><span class="tc"><span class="tn">${esc(p.name)}</span><span class="tm">${esc(p.loc)} · ${esc(p.label)}</span></span></a>`;
       }).join('')}</div>${shown.length < list.length ? `<div class="more-wrap"><button class="more" id="more">Show all ${list.length} projects</button></div>` : ''}`;
     } else {
-      out.innerHTML = `<div class="list">${list.map((p, i) => `<a class="row" href="#p-${esc(p.id)}" data-img="${esc(p.imgs[0])}"><span class="n">${pad(i + 1)}</span><span class="rn">${esc(p.name)}</span><span class="c">${esc(p.loc)}</span><span class="c lb">${esc(p.label)}</span><span class="c fig">${esc(p.fig)}</span></a>`).join('')}</div>`;
+      out.innerHTML = `<div class="list">${list.map((p, i) => `<a class="row" href="#p-${esc(p.id)}" data-img="${esc(p.imgs[0])}"><span class="rn">${esc(p.name)}</span><span class="c">${esc(p.loc)}</span><span class="c lb">${esc(p.label)}</span><span class="c fig">${p.fig ? `${esc(p.fig)}<small>${esc(p.unit)}</small>` : ''}</span></a>`).join('')}</div>`;
     }
     out.classList.remove('fading');
   }, reduced ? 0 : 220);
@@ -1781,7 +1777,6 @@ function openProject(id) {
   const k = seq.indexOf(p), prev = seq[(k - 1 + seq.length) % seq.length], next = seq[(k + 1) % seq.length];
   if (!sheet.classList.contains('open')) lastFocus = document.activeElement;
   sheet.classList.remove('person-mode');
-  $('#sh-n').textContent = pad(p.featured || P.indexOf(p) + 1);
   $('#sh-sec').textContent = p.label;
   $('#sh-title').textContent = p.name;
   $('#sh-loc').textContent = p.loc;
@@ -1804,7 +1799,6 @@ function openPerson(id) {
   const p = PEOPLE[k], prev = PEOPLE[(k - 1 + PEOPLE.length) % PEOPLE.length], next = PEOPLE[(k + 1) % PEOPLE.length];
   if (!sheet.classList.contains('open')) lastFocus = document.activeElement;
   sheet.classList.add('person-mode');
-  $('#sh-n').textContent = 'C';
   $('#sh-sec').textContent = p.role;
   $('#sh-title').textContent = p.name;
   $('#sh-loc').textContent = '';
