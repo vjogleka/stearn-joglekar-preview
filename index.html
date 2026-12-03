@@ -1,0 +1,1913 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stearn-Joglekar, Ltd. | Consulting Structural Engineers</title>
+<meta name="description" content="Stearn-Joglekar, Ltd. is a consulting structural engineering firm established in 1990. Chicago, Illinois.">
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Stearn-Joglekar, Ltd. | Website concept">
+<meta property="og:description" content="A preview of a new website for Stearn-Joglekar, Ltd., Consulting Structural Engineers, Chicago.">
+<meta property="og:image" content="https://vjogleka.github.io/stearn-joglekar-preview/thumb.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#033649">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' fill='%23033649'/><circle cx='32' cy='32' r='20' fill='none' stroke='%23CDB380' stroke-width='3'/><text x='32' y='39' font-family='Arial' font-weight='700' font-size='19' fill='%23CDB380' text-anchor='middle'>SJ</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:ital,wght@0,300..900;1,300..900&display=swap" rel="stylesheet">
+<style>
+/* VOICE: the firm's 2026 Statement of Qualifications, built as a website. Calm, exact, senior.
+   IDEA: a structural drawing set. Grid lines with lettered bubbles organise every section.
+   PICTURE: full-bleed project photography, one decisive image per view.
+   COLOUR and TYPE: petrol #033649 grounds, teal #036564 and brass #CDB380 accents; Libre Franklin (Franklin Gothic revival).
+   LAYOUT: deck page grammar: bubble + tracked label, bold title, key figure, two-column facts. */
+:root{
+  --petrol:#033649;--petrol-2:#0a4357;--petrol-line:#1f5568;
+  --teal:#036564;--brass:#CDB380;--brass-dim:#a89466;
+  --paper:#ffffff;--panel:#edf1f2;
+  --ink:#0b2a36;--body:#34464d;--mute:#64767d;--line:#d5dde0;
+  --on-dark:#f4f6f6;--on-dark-mute:#a9bcc3;
+  --f:"Libre Franklin","Franklin Gothic Medium","Franklin Gothic",ui-sans-serif,system-ui,sans-serif;
+  --ease:cubic-bezier(.16,1,.3,1);--ease-io:cubic-bezier(.76,0,.24,1);
+  --gut:clamp(20px,3.4vw,52px);--hdr:76px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;scroll-snap-type:y proximity}
+body{margin:0;overflow-x:clip;font-family:var(--f);font-size:17px;line-height:1.6;color:var(--body);background:var(--paper);-webkit-font-smoothing:antialiased}
+body.locked{overflow:hidden}
+img{display:block;max-width:100%}
+a{color:inherit}
+a,button{-webkit-tap-highlight-color:transparent}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer;text-align:inherit}
+h1,h2,h3,h4,p,ul,ol,dl,dd,figure{margin:0}
+ul,ol{padding:0;list-style:none}
+:focus-visible{outline:2px solid var(--teal);outline-offset:3px}
+.dark :focus-visible{outline-color:var(--brass)}
+.skip{position:absolute;left:-9999px;top:8px;z-index:400;background:var(--petrol);color:var(--on-dark);padding:10px 14px}
+.skip:focus{left:8px}
+.wrap{padding-inline:var(--gut)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.lab{font-size:12px;font-weight:500;letter-spacing:.2em;text-transform:uppercase;color:var(--teal);line-height:1.4}
+.dark .lab{color:var(--brass)}
+.bub{flex:0 0 auto;width:40px;height:40px;border-radius:50%;border:1.5px solid currentColor;display:inline-grid;place-items:center;font-size:13px;font-weight:600;letter-spacing:.02em;font-variant-numeric:tabular-nums;line-height:1}
+.bub.sm{width:30px;height:30px;font-size:11px;border-width:1.2px}
+.chap{display:flex;align-items:center;gap:14px;color:var(--ink)}
+.dark .chap{color:var(--brass)}
+.chap .lab{color:inherit}
+.h2{font-size:clamp(38px,5vw,76px);font-weight:800;line-height:1.02;letter-spacing:-.025em;color:var(--ink);text-wrap:balance}
+.dark .h2{color:var(--on-dark)}
+.dark{background:var(--petrol);color:var(--on-dark-mute)}
+.grid-lines{position:absolute;inset:0;pointer-events:none;z-index:0}
+.grid-lines i{position:absolute;top:0;bottom:0;width:1px;background:var(--petrol-line)}
+.grid-lines b{position:absolute;top:22px;transform:translateX(-50%);width:30px;height:30px;border-radius:50%;border:1.2px solid var(--petrol-line);background:var(--petrol);display:grid;place-items:center;font-size:11px;font-weight:500;color:var(--on-dark-mute)}
+
+/* ---------- Loader ---------- */
+#loader{position:fixed;inset:0;z-index:300;opacity:0;visibility:hidden;transition:opacity .35s ease,visibility .35s,transform 1.1s var(--ease-io)}
+#loader.show{opacity:1;visibility:visible}
+#loader.done{transform:translateY(-100%)}
+#loader[hidden]{display:none}
+.ld-in{position:relative;z-index:1;height:100%;display:grid;place-items:center}
+.ld-center{display:grid;justify-items:center;gap:30px;text-align:center}
+.ld-word{font-size:clamp(24px,3vw,34px);font-weight:800;color:var(--on-dark);letter-spacing:-.015em;line-height:1.05}
+.ld-sub{margin-top:10px;font-size:15px;color:var(--brass)}
+.ld-foot{position:absolute;z-index:1;left:calc(var(--gut) + 18px);right:var(--gut);bottom:28px;display:flex;justify-content:space-between;align-items:end;gap:20px;font-size:13px;line-height:1.6}
+.ld-pct{font-weight:800;font-size:clamp(44px,6vw,84px);line-height:.8;color:var(--on-dark);font-variant-numeric:tabular-nums;letter-spacing:-.03em}
+.ld-bar{position:absolute;left:0;bottom:0;height:3px;width:100%;background:var(--brass);transform-origin:left;transform:scaleX(0);transition:transform .5s var(--ease);z-index:2}
+
+/* ---------- Header ---------- */
+.hdr{position:fixed;top:0;left:0;right:0;z-index:50;height:var(--hdr);display:flex;align-items:center;justify-content:space-between;gap:24px;padding-inline:var(--gut);color:var(--ink);background:rgba(255,255,255,.95);border-bottom:1px solid var(--line);transition:background .4s,color .4s,border-color .4s,transform .5s var(--ease)}
+body.over-hero .hdr{background:transparent;color:var(--on-dark);border-color:transparent}
+body.sheet-open .hdr{transform:translateY(-100%)}
+.brand{display:flex;flex-direction:column;text-decoration:none;line-height:1}
+.brand b{font-weight:800;font-size:19px;letter-spacing:-.01em}
+.brand span{font-size:12.5px;margin-top:5px;color:var(--teal);font-weight:500}
+body.over-hero .brand span{color:#e6d3a8}
+.nav{display:flex;align-items:center;gap:clamp(18px,2.4vw,36px);font-size:15px;font-weight:500}
+.nav a{text-decoration:none;position:relative;padding-block:6px}
+.nav a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:var(--teal);transform:scaleX(0);transform-origin:right;transition:transform .45s var(--ease)}
+body.over-hero .nav a::after{background:var(--brass)}
+.nav a:hover::after,.nav a:focus-visible::after{transform:scaleX(1);transform-origin:left}
+.nav .tel{font-variant-numeric:tabular-nums;font-weight:700}
+.menu-btn{display:none;font-size:13px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;padding:12px 0}
+#menu{position:fixed;inset:0;z-index:120;display:flex;flex-direction:column;justify-content:space-between;padding:calc(var(--hdr) + 16px) var(--gut) 32px;clip-path:inset(0 0 100% 0);transition:clip-path .8s var(--ease-io);visibility:hidden}
+#menu.open{clip-path:inset(0 0 0 0);visibility:visible}
+#menu li{border-top:1px solid var(--petrol-line)}
+#menu li:last-child{border-bottom:1px solid var(--petrol-line)}
+#menu li a{display:flex;align-items:center;gap:18px;text-decoration:none;padding:12px 0;font-weight:800;font-size:clamp(36px,10vw,72px);letter-spacing:-.025em;line-height:1.05;color:var(--on-dark)}
+#menu li a .bub{color:var(--brass)}
+#menu .m-foot{display:grid;gap:4px;font-size:15px}
+#menu .m-foot a{color:var(--on-dark);text-decoration:none;font-weight:600}
+.menu-close{position:absolute;top:0;right:var(--gut);height:var(--hdr);font-size:13px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--on-dark)}
+
+/* ---------- Hero ---------- */
+.hero{position:relative;height:100svh;min-height:560px;background:var(--petrol);color:var(--on-dark);overflow:hidden}
+.slide{position:absolute;inset:0;opacity:0;transition:opacity 1.4s var(--ease)}
+.slide.active{opacity:1;z-index:1}
+.slide img{width:100%;height:100%;object-fit:cover;transform:scale(1.1)}
+.slide.active img{animation:kb 9s linear forwards}
+@keyframes kb{from{transform:scale(1.1)}to{transform:scale(1)}}
+body:not(.ready) .slide.active img{animation-play-state:paused}
+.hero::after{content:"";position:absolute;inset:0;z-index:2;pointer-events:none;background:linear-gradient(180deg,rgba(3,26,36,.7) 0%,rgba(3,26,36,.25) 14%,rgba(3,26,36,0) 26%,rgba(3,26,36,.08) 38%,rgba(3,30,41,.72) 58%,rgba(3,30,41,.92) 100%)}
+.cap{position:absolute;z-index:3;left:var(--gut);right:var(--gut);bottom:clamp(28px,5vh,56px);display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:end}
+.cap .clip{overflow:hidden;display:block}
+.cap .clip>span{display:block;transition:transform .9s var(--ease),opacity .6s var(--ease)}
+.cap .clip>span.bub{display:grid}
+.cap.out .clip>span{transform:translateY(105%);opacity:0;transition-duration:.35s;transition-timing-function:ease-in}
+body:not(.ready) .cap .clip>span{transform:translateY(105%);opacity:0}
+.cap-top{display:flex;align-items:center;gap:12px;color:var(--brass);margin-bottom:16px}
+.cap-top .lab{color:#e6d3a8;font-weight:600}
+.cap-top .bub{color:#e6d3a8;border-width:1.5px}
+.cap-name{font-size:clamp(40px,6.4vw,108px);font-weight:800;line-height:.98;letter-spacing:-.03em;max-width:17ch;text-wrap:balance}
+.cap-meta{margin-top:18px;display:flex;flex-wrap:wrap;align-items:baseline;gap:10px 30px;font-size:16px;color:var(--on-dark-mute)}
+.cap-fig b{font-size:22px;font-weight:800;color:var(--on-dark);letter-spacing:-.01em;margin-right:8px}
+.cap-cta{display:inline-flex;align-items:center;gap:10px;font-weight:600;color:var(--on-dark);text-decoration:none;border-bottom:2px solid var(--brass);padding-bottom:3px}
+.cap-cta svg{transition:transform .4s var(--ease)}
+.cap-cta:hover svg{transform:translateX(4px)}
+.ctrl{display:grid;justify-items:end;gap:14px}
+.count{white-space:nowrap;font-weight:800;font-size:clamp(26px,2.6vw,40px);font-variant-numeric:tabular-nums;line-height:1;letter-spacing:-.02em}
+.count small{font-size:.5em;color:var(--on-dark-mute);font-weight:500;margin-left:4px}
+.ticks{display:flex;gap:6px}
+.ticks button{width:34px;height:22px;position:relative}
+.ticks button::before,.ticks button::after{content:"";position:absolute;left:0;right:0;top:10px;height:2px;background:rgba(244,246,246,.3)}
+.ticks button::after{background:var(--brass);transform:scaleX(0);transform-origin:left}
+.ticks button.done::after{transform:scaleX(1)}
+.ticks button.on::after{animation:tick var(--dur,6.5s) linear forwards}
+body:not(.ready) .ticks button.on::after{animation-play-state:paused}
+@keyframes tick{to{transform:scaleX(1)}}
+
+/* ---------- A. Firm ---------- */
+.firm{padding-block:clamp(90px,12vw,180px) clamp(60px,7vw,110px)}
+.firm-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(36px,6vw,110px);margin-top:clamp(28px,3vw,44px)}
+.firm-grid .h2{max-width:16ch}
+.firm-copy{display:grid;gap:18px;max-width:64ch;padding-top:8px}
+.firm-copy p:first-child{font-size:clamp(19px,1.6vw,22px);color:var(--ink);line-height:1.5}
+.glance{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(10px,1.2vw,18px);margin-top:clamp(56px,7vw,100px)}
+.glance div{background:var(--panel);padding:clamp(22px,2.4vw,34px) clamp(20px,2vw,30px) clamp(24px,2.6vw,36px)}
+.glance b{display:block;font-size:clamp(44px,5.4vw,84px);font-weight:800;color:var(--petrol);letter-spacing:-.035em;line-height:1;margin-bottom:16px;font-variant-numeric:tabular-nums}
+.glance span{font-size:15px;line-height:1.45;color:var(--body);display:block;max-width:26ch}
+.creds-line{margin-top:18px;font-size:14px;color:var(--mute)}
+
+.expand{position:relative;height:220vh;background:var(--paper)}
+.expand-pin{position:sticky;top:0;height:100vh;overflow:hidden;display:grid;place-items:center}
+.expand-img{position:absolute;inset:0;clip-path:inset(14vh 22vw 14vh 22vw);will-change:clip-path}
+.expand-img img{width:100%;height:100%;object-fit:cover;transform:scale(1.18);will-change:transform}
+.expand-img::after{content:"";position:absolute;inset:0;background:rgba(3,40,55,.68);opacity:var(--shade,0)}
+.expand-txt{position:relative;z-index:2;color:var(--on-dark);width:min(1100px,100% - 2*var(--gut));opacity:var(--t,0);transform:translateY(calc((1 - var(--t,0))*30px))}
+.expand-txt .lab{color:var(--brass);margin-bottom:20px;display:block}
+.expand-txt p{font-size:clamp(28px,4vw,60px);line-height:1.08;font-weight:700;letter-spacing:-.025em;max-width:24ch}
+.expand-txt small{display:block;margin-top:22px;font-size:14px;color:var(--on-dark-mute)}
+
+/* ---------- B. Selected projects ---------- */
+.featured{padding-block:clamp(80px,10vw,150px) clamp(40px,5vw,72px)}
+.sec-head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-top:22px;margin-bottom:clamp(28px,3vw,44px)}
+.sec-head p{max-width:46ch;color:var(--mute);font-size:16px;margin-top:14px}
+.reel-nav{display:flex;gap:8px}
+.reel-nav button{width:52px;height:52px;border:1.5px solid var(--petrol);color:var(--petrol);display:grid;place-items:center;transition:background .3s,color .3s}
+.reel-nav button:hover{background:var(--petrol);color:var(--on-dark)}
+.reel{display:flex;gap:clamp(14px,1.6vw,24px);overflow-x:auto;scroll-snap-type:x mandatory;padding-inline:var(--gut);scroll-padding-inline:var(--gut);scrollbar-width:none;cursor:grab;padding-bottom:6px}
+.reel::-webkit-scrollbar{display:none}
+.reel.drag{cursor:grabbing;scroll-snap-type:none}
+.fp{flex:0 0 clamp(270px,27vw,420px);min-width:0;scroll-snap-align:start;text-decoration:none;display:block;color:var(--body)}
+.fp .ph{display:block;height:clamp(200px,39vh,500px);overflow:hidden;background:var(--panel)}
+.featured .sec-head{margin-bottom:clamp(16px,2.4vh,32px)}
+.fp img{width:100%;height:100%;object-fit:cover;transition:transform 1.1s var(--ease);pointer-events:none}
+.fp:hover img,.fp:focus-visible img{transform:scale(1.05)}
+.fp .fp-top{display:flex;align-items:center;gap:10px;margin-top:16px;color:var(--ink)}
+.fp .fp-name{display:block;margin-top:12px;font-size:clamp(20px,1.7vw,25px);font-weight:700;line-height:1.15;letter-spacing:-.015em;color:var(--ink);transition:color .3s}
+.fp:hover .fp-name{color:var(--teal)}
+.fp .fp-loc{display:block;margin-top:4px;font-size:14px;color:var(--teal)}
+.fp .fp-fig{display:block;margin-top:14px;padding-top:12px;border-top:1px solid var(--line);font-size:14px;color:var(--mute)}
+.fp .fp-fig b{font-size:22px;font-weight:800;color:var(--petrol);letter-spacing:-.02em;margin-right:8px}
+
+/* ---------- Archive ---------- */
+.archive{padding-block:clamp(60px,7vw,110px) clamp(90px,10vw,150px)}
+.pj-head{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:end;gap:24px;border-bottom:2px solid var(--petrol);padding-bottom:18px;margin-top:22px}
+.pj-head .h2 sup{font-size:.3em;vertical-align:top;color:var(--teal);margin-left:.2em;font-weight:600;letter-spacing:0;position:relative;top:.3em}
+.views{display:flex;border:1.5px solid var(--petrol)}
+.views button{padding:10px 18px;font-size:14px;font-weight:600;color:var(--petrol)}
+.views button[aria-pressed=true]{background:var(--petrol);color:var(--on-dark)}
+.filters{display:flex;flex-wrap:wrap;gap:8px 26px;padding:18px 0 clamp(26px,3vw,40px);font-size:15px}
+.filters button{color:var(--mute);font-weight:500;padding:4px 0;border-bottom:2px solid transparent;transition:color .25s,border-color .25s}
+.filters button sup{font-size:11px;margin-left:3px;font-variant-numeric:tabular-nums}
+.filters button:hover{color:var(--ink)}
+.filters button[aria-pressed=true]{color:var(--ink);border-color:var(--teal);font-weight:700}
+#pj-out{transition:opacity .35s var(--ease)}
+#pj-out.fading{opacity:0}
+.grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:clamp(12px,1.4vw,22px);row-gap:clamp(30px,3.4vw,52px)}
+.tile{text-decoration:none;display:block;grid-column:span var(--span,4);min-width:0}
+.tile .ti{display:block;overflow:hidden;background:var(--panel);height:var(--h);position:relative}
+.tile.big{--h:clamp(280px,32vw,580px)}
+.tile.sm{--h:clamp(220px,22vw,400px)}
+.tile img{width:100%;height:100%;object-fit:cover;transition:transform 1s var(--ease)}
+.tile:hover img,.tile:focus-visible img{transform:scale(1.045)}
+.tile .star{position:absolute;left:12px;top:12px;background:var(--petrol);color:var(--brass);font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;padding:6px 9px}
+.tile .tc{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 14px;padding-top:12px;align-items:start}
+.tile .tc .n{font-size:13px;color:var(--mute);font-variant-numeric:tabular-nums;padding-top:3px}
+.tile .tn{display:block;font-size:clamp(18px,1.45vw,22px);font-weight:700;line-height:1.2;letter-spacing:-.01em;color:var(--ink);transition:color .3s}
+.tile:hover .tn{color:var(--teal)}
+.tile .tm{grid-column:2;font-size:14px;color:var(--mute)}
+.list{border-top:1px solid var(--petrol)}
+.row{display:grid;grid-template-columns:56px minmax(0,1.6fr) minmax(0,.8fr) minmax(0,.8fr) minmax(0,.6fr);gap:18px;align-items:baseline;padding:20px 4px;border-bottom:1px solid var(--line);text-decoration:none;transition:background .25s}
+.row:hover,.row:focus-visible{background:var(--panel)}
+.row .n{font-size:13px;color:var(--mute);font-variant-numeric:tabular-nums}
+.row .rn{font-size:clamp(19px,1.8vw,27px);font-weight:700;letter-spacing:-.015em;line-height:1.18;color:var(--ink);transition:color .3s}
+.row:hover .rn{color:var(--teal)}
+.row .c{font-size:14px;color:var(--mute)}
+.row .c.fig{color:var(--petrol);font-weight:700;text-align:right;white-space:nowrap}
+#peek{position:fixed;left:0;top:0;z-index:40;width:300px;aspect-ratio:4/3;pointer-events:none;opacity:0;transform:translate3d(-999px,0,0);transition:opacity .25s;overflow:hidden;background:var(--panel)}
+#peek.on{opacity:1}
+#peek img{width:100%;height:100%;object-fit:cover}
+
+/* ---------- Public owners band (bottom of page) ---------- */
+.owners-band{background:var(--panel);padding-block:clamp(48px,6vw,80px)}
+.ob-head{display:flex;justify-content:space-between;align-items:baseline;gap:8px 24px;flex-wrap:wrap;border-bottom:1.5px solid var(--petrol);padding-bottom:12px;margin-bottom:clamp(18px,2vw,26px)}
+.ob-head h2{font-size:clamp(20px,1.8vw,26px);font-weight:800;color:var(--petrol);letter-spacing:-.015em}
+.ob-head p{font-size:14px;color:var(--mute)}
+.ow-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(10px,1.2vw,18px)}
+.ow{background:var(--paper);padding:clamp(16px,1.6vw,22px) clamp(18px,1.8vw,24px)}
+.ow h3{font-size:16px;font-weight:700;color:var(--petrol);line-height:1.25;letter-spacing:-.01em;margin-bottom:10px}
+.ow li a{display:flex;justify-content:space-between;gap:14px;padding:7px 0;border-top:1px solid var(--line);font-size:14px;text-decoration:none;color:var(--body)}
+.ow li a span:last-child{color:var(--teal);transition:transform .35s var(--ease)}
+.ow li a:hover{color:var(--ink)}
+.ow li a:hover span:last-child{transform:translateX(4px)}
+.ow li .plain{display:block;padding:9px 0;border-top:1px solid var(--line);font-size:15px}
+
+/* ---------- Collaborators ---------- */
+.collab{padding-block:clamp(80px,9vw,140px)}
+.collab-head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;border-bottom:2px solid var(--petrol);padding-bottom:18px;margin:0 0 clamp(28px,3vw,44px)}
+.collab-head p{color:var(--mute);font-size:16px;max-width:40ch}
+.names{font-size:clamp(20px,2vw,30px);line-height:1.45;font-weight:500;letter-spacing:-.01em;color:var(--ink);max-width:72ch}
+.names span{white-space:nowrap}
+.names span::after{content:" / ";color:var(--brass-dim);font-weight:400;white-space:pre}
+.names span:last-child::after{content:""}
+
+/* ---------- Services ---------- */
+.sv-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.sv-media{position:sticky;top:0;height:100vh;overflow:hidden}
+.sv-media img{width:100%;height:100%;object-fit:cover}
+.sv-media figcaption{position:absolute;left:var(--gut);bottom:28px;font-size:13px;color:var(--on-dark);background:rgba(3,40,55,.7);padding:6px 10px}
+.sv-body{padding:clamp(80px,10vw,150px) var(--gut) clamp(80px,10vw,150px) clamp(32px,5vw,90px)}
+.sv-body .h2{margin-top:22px}
+.sv-group{margin-top:clamp(44px,5vw,76px)}
+.sv-group h3{font-size:clamp(20px,1.7vw,24px);font-weight:700;color:var(--on-dark);letter-spacing:-.01em;margin-bottom:16px;display:flex;justify-content:space-between;align-items:center;gap:16px}
+.sv-group h3 .bub{color:var(--brass)}
+.sv-group ol{border-top:1px solid var(--petrol-line)}
+.sv-group li{display:grid;grid-template-columns:52px minmax(0,1fr);padding:15px 0;border-bottom:1px solid var(--petrol-line);font-size:clamp(17px,1.4vw,21px);line-height:1.35;color:var(--on-dark)}
+.sv-group li span{color:var(--brass);font-size:13px;font-variant-numeric:tabular-nums;padding-top:4px}
+
+/* ---------- C. People ---------- */
+.people{padding-block:clamp(90px,10vw,160px)}
+.pp-head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;border-bottom:2px solid var(--petrol);padding-bottom:18px;margin:22px 0 clamp(28px,3vw,44px)}
+.pp-head p{color:var(--mute);max-width:44ch;font-size:16px}
+.pp-row{display:grid;gap:clamp(12px,1.4vw,22px)}
+.pp-row.principals{grid-template-columns:repeat(2,minmax(0,1fr))}
+.pp-row.team{grid-template-columns:repeat(3,minmax(0,1fr));margin-top:18px}
+.pp-sub{margin-top:clamp(48px,5vw,72px);padding-top:18px;border-top:1px solid var(--line)}
+.person{display:block;width:100%;min-width:0}
+.person .ph{display:block;overflow:hidden;aspect-ratio:3/2;background:var(--panel)}
+.principals .person .ph{aspect-ratio:16/10}
+.person img{width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.04);transition:filter .6s,transform 1s var(--ease)}
+.person:hover img,.person[aria-expanded=true] img{filter:none;transform:scale(1.03)}
+.person .pn{display:flex;justify-content:space-between;gap:14px;align-items:start;padding-top:14px}
+.person .p-h{display:block;font-size:clamp(18px,1.6vw,24px);font-weight:700;line-height:1.18;letter-spacing:-.015em;color:var(--ink)}
+.principals .person .p-h{font-size:clamp(24px,2.4vw,36px);font-weight:800}
+.person .role{font-size:14px;color:var(--teal);margin-top:5px;display:block}
+.person .plus{flex:0 0 auto;width:32px;height:32px;border-radius:50%;border:1.5px solid var(--petrol);color:var(--petrol);display:grid;place-items:center;transition:transform .5s var(--ease),background .3s,color .3s;margin-top:2px}
+.person[aria-expanded=true] .plus{transform:rotate(45deg);background:var(--petrol);color:var(--brass)}
+.bio{display:grid;grid-template-rows:0fr;transition:grid-template-rows .7s var(--ease)}
+.bio.open{grid-template-rows:1fr}
+.bio>div{overflow:hidden}
+.bio-in{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:clamp(28px,5vw,80px);padding:clamp(28px,3vw,44px) 0 clamp(8px,1vw,16px);margin-top:clamp(20px,2vw,28px);border-top:1px solid var(--line)}
+.bio-in h4{font-size:clamp(24px,2.2vw,32px);font-weight:800;letter-spacing:-.02em;margin-bottom:6px;line-height:1.15;color:var(--ink)}
+.bio-in .r{display:block;color:var(--teal);font-size:15px;margin-bottom:18px}
+.bio-in p{max-width:68ch;margin-bottom:14px}
+.bio-in dl{display:grid;gap:22px;align-content:start;background:var(--panel);padding:24px}
+.bio-in dt{margin-bottom:8px}
+.bio-in dd{font-size:15px;line-height:1.45;color:var(--ink)}
+.bio-in dd+dd{margin-top:10px}
+.bio-in dd small{display:block;color:var(--mute);font-size:14px}
+
+/* ---------- D. Contact ---------- */
+.contact{position:relative;overflow:hidden;padding-block:clamp(110px,12vw,190px) clamp(40px,5vw,70px)}
+.contact .wrap{position:relative;z-index:1}
+.ct-name{margin-top:26px;font-size:clamp(46px,8vw,132px);font-weight:800;color:var(--on-dark);letter-spacing:-.035em;line-height:.98}
+.ct-sub{margin-top:14px;font-size:clamp(18px,1.8vw,24px);color:var(--brass)}
+.ct-big{margin-top:clamp(40px,5vw,72px);display:grid;gap:6px}
+.ct-big a{text-decoration:none;font-size:clamp(26px,3.6vw,56px);font-weight:700;letter-spacing:-.025em;line-height:1.1;color:var(--on-dark);width:fit-content;background:linear-gradient(var(--brass),var(--brass)) 0 100%/0 2px no-repeat;transition:background-size .6s var(--ease);overflow-wrap:anywhere}
+.ct-big a:hover{background-size:100% 2px}
+.ct-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:30px;margin-top:clamp(60px,7vw,110px);padding-top:24px;border-top:1px solid var(--petrol-line);font-size:15px;line-height:1.6;color:var(--on-dark)}
+.ct-grid .lab{display:block;margin-bottom:10px}
+footer{background:#022837;color:var(--on-dark-mute);font-size:13px;padding:22px 0}
+footer .wrap{display:flex;justify-content:space-between;gap:12px 24px;flex-wrap:wrap}
+
+/* ---------- Project sheet (deck project page) ---------- */
+#sheet{position:fixed;inset:0;z-index:150;display:grid;grid-template-columns:minmax(380px,.95fr) minmax(0,1.6fr);background:var(--paper);transform:translateY(100%);transition:transform .9s var(--ease-io);visibility:hidden}
+#sheet.open{transform:none;visibility:visible}
+.sh-body{display:flex;flex-direction:column;overflow-y:auto;padding:26px clamp(24px,3vw,52px) 26px;order:1}
+.sh-top{display:flex;justify-content:space-between;align-items:center;gap:20px}
+.sh-tag{display:flex;align-items:center;gap:12px;color:var(--ink)}
+.sh-close{display:inline-flex;align-items:center;gap:10px;color:var(--petrol);font-size:12px;letter-spacing:.18em;text-transform:uppercase;font-weight:700;padding:8px 0}
+.sh-close i{width:38px;height:38px;border-radius:50%;border:1.5px solid var(--petrol);display:grid;place-items:center;transition:background .3s,color .3s}
+.sh-close:hover i{background:var(--petrol);color:var(--brass)}
+#sh-title{margin-top:clamp(24px,4vh,48px);font-size:clamp(32px,2.9vw,50px);font-weight:800;line-height:1.04;letter-spacing:-.025em;color:var(--petrol);text-wrap:balance}
+.sh-loc{margin-top:10px;color:var(--teal);font-size:16px}
+.sh-fig{margin-top:28px}
+.sh-fig:empty{display:none}
+.sh-fig b{display:block;font-size:clamp(44px,4.4vw,72px);font-weight:800;color:var(--petrol);letter-spacing:-.035em;line-height:1}
+.sh-fig .lab{display:block;margin-top:8px}
+.sh-desc{margin-top:26px;font-size:16.5px;line-height:1.62;max-width:60ch}
+#sh-facts{margin-top:28px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 24px;padding-top:22px;border-top:1px solid var(--line)}
+#sh-facts:empty{display:none}
+#sh-facts dt{margin-bottom:6px}
+#sh-facts dd{font-size:15px;color:var(--ink);line-height:1.4}
+.sh-credit{margin-top:20px;font-size:13px;color:var(--mute);font-style:italic}
+.sh-pn{margin-top:auto;padding-top:36px;display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.sh-pn a{text-decoration:none;border-top:1.5px solid var(--petrol);padding-top:12px;display:block}
+.sh-pn a .lab{display:block;margin-bottom:4px}
+.sh-pn a b{font-weight:700;font-size:15px;line-height:1.3;display:block;color:var(--ink)}
+.sh-pn a:last-child{text-align:right}
+.sh-pn a:hover b{color:var(--teal)}
+.sh-media{position:relative;background:var(--petrol);overflow:hidden;order:2;display:grid;gap:6px}
+.sh-media.m2{grid-template-rows:1.7fr 1fr}
+.sh-media.m3{grid-template-rows:1.7fr 1fr;grid-template-columns:1fr 1fr}
+.sh-media.m3 .sm0{grid-column:1/3}
+.sh-media .sm{position:relative;overflow:hidden;background:var(--petrol-2)}
+.sh-media .sm img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .6s}
+.sh-media .sm img.ok{opacity:1}
+
+/* ---------- Concept controls ---------- */
+#concept{position:fixed;right:16px;bottom:16px;z-index:60;font-size:13px;opacity:0;transform:translateY(12px);pointer-events:none;transition:opacity .4s,transform .4s var(--ease)}
+body.past-hero #concept{opacity:1;transform:none;pointer-events:auto}
+body.sheet-open #concept{opacity:0;pointer-events:none}
+#concept>button{background:var(--petrol);color:var(--on-dark);padding:10px 14px;font-weight:600;display:flex;gap:8px;align-items:center;box-shadow:0 6px 24px rgba(3,40,55,.3)}
+#concept>button i{width:8px;height:8px;background:var(--brass);border-radius:50%}
+.cc-panel{position:absolute;right:0;bottom:calc(100% + 8px);width:290px;background:var(--petrol);color:var(--on-dark);padding:16px;display:none;box-shadow:0 12px 40px rgba(3,40,55,.35)}
+#concept.open .cc-panel{display:grid;gap:12px}
+.cc-panel p{color:var(--on-dark-mute);line-height:1.45}
+.cc-panel label{display:grid;gap:6px;font-weight:600}
+.cc-panel select{font:inherit;background:var(--petrol-2);color:var(--on-dark);border:1px solid var(--petrol-line);padding:8px}
+.cc-panel .cc-btn{background:var(--brass);color:var(--petrol);padding:10px;font-weight:700;text-align:center}
+
+
+/* ---------- Full-screen sections ---------- */
+.screen{min-height:100svh;scroll-snap-align:start;display:flex;flex-direction:column;justify-content:center;padding-top:calc(var(--hdr) + clamp(24px,5vh,64px));padding-bottom:clamp(40px,7vh,90px)}
+.screen.tall{justify-content:flex-start}
+.hero,.expand,.services{scroll-snap-align:start}
+.glance-s .glance{margin-top:clamp(28px,4vh,56px)}
+.glance-s .glance b{font-size:clamp(52px,7vw,120px)}
+.glance-s .glance span{font-size:16px}
+.sv-grid{min-height:100svh}
+.sv-body{display:flex;flex-direction:column;justify-content:center;padding-top:calc(var(--hdr) + clamp(24px,5vh,64px))}
+.more-wrap{display:flex;justify-content:center;margin-top:clamp(36px,4vw,56px)}
+.more{border:1.5px solid var(--petrol);color:var(--petrol);font-weight:700;font-size:15px;padding:16px 26px;min-height:48px;transition:background .3s,color .3s}
+.more:hover{background:var(--petrol);color:var(--on-dark)}
+.fs-btn{display:none;width:36px;height:36px;border:1.5px solid currentColor;border-radius:50%;place-items:center;opacity:.85}
+.fs-btn.ok{display:grid}
+.fs-btn:hover{opacity:1}
+#dots{position:fixed;right:16px;top:50%;transform:translateY(-50%);z-index:45;display:grid;gap:9px;transition:opacity .4s}
+#dots a{width:26px;height:26px;border-radius:50%;border:1.2px solid var(--petrol);display:grid;place-items:center;font-size:10px;font-weight:600;color:var(--petrol);text-decoration:none;background:rgba(255,255,255,.9);opacity:.55;position:relative;transition:opacity .3s,background .3s,color .3s,border-color .3s}
+#dots a:hover,#dots a:focus-visible{opacity:1}
+#dots a.on{opacity:1;background:var(--petrol);color:var(--brass)}
+#dots a span{position:absolute;right:34px;top:50%;transform:translateY(-50%);white-space:nowrap;font-size:11px;letter-spacing:.14em;text-transform:uppercase;background:var(--petrol);color:var(--on-dark);padding:5px 9px;opacity:0;pointer-events:none;transition:opacity .2s}
+#dots a:hover span,#dots a:focus-visible span{opacity:1}
+body.tone-dark #dots a{border-color:rgba(244,246,246,.6);color:var(--on-dark);background:rgba(3,54,73,.55)}
+body.tone-dark #dots a.on{background:var(--brass);border-color:var(--brass);color:var(--petrol)}
+body.sheet-open #dots,body:not(.ready) #dots{opacity:0;pointer-events:none}
+@media (max-width:1199px){#dots{display:none}}
+
+[data-reveal]{opacity:0;transform:translateY(28px);transition:opacity 1s var(--ease),transform 1.1s var(--ease)}
+[data-reveal].in{opacity:1;transform:none}
+
+@media (max-width:1080px){
+  .nav a:not(.tel){display:none}
+  .menu-btn{display:block}
+  .firm-grid{grid-template-columns:1fr}
+  .glance{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .ow-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .sv-grid{grid-template-columns:1fr}
+  .sv-media{position:relative;height:56vh}
+  .row{grid-template-columns:44px minmax(0,1.6fr) minmax(0,1fr)}
+  .row .c.lb,.row .c.fig{display:none}
+  .ct-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  #sheet{grid-template-columns:1fr;grid-template-rows:44vh minmax(0,1fr)}
+  .sh-media{order:0}
+  .sh-media.m2,.sh-media.m3{grid-template-rows:1fr;grid-template-columns:1fr}
+  .sh-media .sm:not(.sm0){display:none}
+  .sh-close{position:fixed;top:12px;right:12px;z-index:5;background:rgba(255,255,255,.94);padding:5px 5px 5px 14px;border-radius:999px;box-shadow:0 4px 18px rgba(3,40,55,.18)}
+  .sh-top{padding-right:140px}
+  .fs-btn.ok{display:none}
+  .tile{grid-column:span 6!important}
+  .tile .ti{height:clamp(200px,34vw,360px)!important}
+}
+@media (max-width:640px){
+  :root{--hdr:64px}
+  body{font-size:16px}
+  .nav .tel{display:none}
+  .brand b{font-size:17px}
+  .brand span{font-size:11.5px}
+  .cap{grid-template-columns:1fr}
+  .ctrl{justify-items:start;grid-auto-flow:column;align-items:center;justify-content:space-between}
+  .ticks button{width:24px}
+  .glance,.ow-grid,.ct-grid{grid-template-columns:1fr}
+  .tile{grid-column:span 12!important}
+  .tile .ti{height:62vw!important}
+  .pp-row.principals,.pp-row.team{grid-template-columns:1fr}
+  .bio-in{grid-template-columns:1fr}
+  .row{grid-template-columns:36px minmax(0,1fr)}
+  .row .c{display:none}
+  .views{display:none}
+  .names span{white-space:normal}
+  .expand-img{clip-path:inset(18vh 8vw 18vh 8vw)}
+  #sh-facts{grid-template-columns:1fr}
+  .ld-foot{font-size:12px}
+  #concept{display:none}
+  .fp{flex-basis:78vw}
+  .fp .ph{height:min(52vh,104vw)}
+  .screen{padding-top:calc(var(--hdr) + 28px)}
+  .sv-body{padding-top:56px}
+  .sv-grid{min-height:0}
+  .cap-name{font-size:clamp(36px,10.5vw,48px)}
+  .glance-s .glance{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:10px}
+  .glance-s .glance div{padding:18px 16px 20px}
+  .glance-s .glance b{font-size:clamp(38px,12vw,56px);margin-bottom:10px}
+  .glance-s .glance span{font-size:13.5px}
+  .ct-big a{font-size:clamp(20px,6.2vw,28px);overflow-wrap:normal}
+  .contact .grid-lines{display:none}
+  .featured .reel-nav{display:none}
+  .firm.screen{justify-content:flex-start}
+}
+@media (hover:none){#peek{display:none}}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
+  .slide img{transform:none}
+  [data-reveal]{opacity:1;transform:none}
+}
+</style>
+</head>
+<body class="over-hero locked">
+<a class="skip" href="#main">Skip to content</a>
+
+<div id="loader" class="dark" role="status" aria-live="polite" aria-label="Loading Stearn-Joglekar">
+  <div class="grid-lines" aria-hidden="true"><i style="left:var(--gut)"></i><b style="left:var(--gut)">A</b><i style="left:50%"></i><b style="left:50%">B</b><i style="left:calc(100% - var(--gut))"></i><b style="left:calc(100% - var(--gut))">C</b></div>
+  <div class="ld-in">
+    <div class="ld-center">
+      <canvas class="ld-orb" aria-hidden="true"></canvas>
+      <div><div class="ld-word">Stearn-Joglekar, Ltd.</div><div class="ld-sub">Consulting Structural Engineers</div></div>
+    </div>
+  </div>
+  <div class="ld-foot">
+    <span>Chicago, Illinois · Established 1990<br>City of Chicago and State of Illinois Certified MBE</span>
+    <span class="ld-pct" aria-hidden="true">00</span>
+  </div>
+  <div class="ld-bar"></div>
+</div>
+
+<header class="hdr">
+  <a class="brand" href="#top" aria-label="Stearn-Joglekar, Ltd. home"><b>Stearn-Joglekar, Ltd.</b><span>Consulting Structural Engineers</span></a>
+  <nav class="nav" aria-label="Main">
+    <a href="#projects">Projects</a>
+    <a href="#firm">Firm</a>
+    <a href="#services">Services</a>
+    <a href="#people">People</a>
+    <a href="#contact">Contact</a>
+    <a class="tel" href="tel:+13124611800">312-461-1800</a>
+    <button class="fs-btn" id="fs-btn" aria-label="Full screen" title="Full screen"><svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M1 5V1h4M9 1h4v4M13 9v4H9M5 13H1V9"/></svg></button>
+    <button class="menu-btn" aria-expanded="false" aria-controls="menu">Menu</button>
+  </nav>
+</header>
+
+<div id="menu" class="dark" aria-label="Menu" role="dialog" aria-modal="true">
+  <button class="menu-close">Close</button>
+  <ol>
+    <li><a href="#firm"><span class="bub sm">A</span>Firm</a></li>
+    <li><a href="#projects"><span class="bub sm">B</span>Projects</a></li>
+    <li><a href="#services"><span class="bub sm">A</span>Services</a></li>
+    <li><a href="#people"><span class="bub sm">C</span>People</a></li>
+    <li><a href="#contact"><span class="bub sm">D</span>Contact</a></li>
+  </ol>
+  <div class="m-foot">
+    <span>223 W. Jackson Blvd., Suite 1110, Chicago, Illinois 60606</span>
+    <a href="tel:+13124611800">312-461-1800</a>
+    <a href="mailto:howard@stearnjoglekar.com">howard@stearnjoglekar.com</a>
+  </div>
+</div>
+
+<nav id="dots" aria-label="Sections"></nav>
+<main id="main">
+  <section class="hero" id="top" data-dot="Start" data-letter="●" data-tone="dark" aria-roledescription="carousel" aria-label="Featured projects">
+    <div id="slides"></div>
+    <div class="cap" id="cap">
+      <div>
+        <div class="cap-top"><span class="clip"><span class="bub sm" id="cap-n">01</span></span><span class="clip"><span class="lab" id="cap-sec">&nbsp;</span></span></div>
+        <h1 class="cap-name"><span class="clip"><span id="cap-name">&nbsp;</span></span></h1>
+        <div class="cap-meta">
+          <span class="clip"><span id="cap-meta">&nbsp;</span></span>
+          <span class="clip"><span><a class="cap-cta" id="cap-cta" href="#projects">View project <svg width="18" height="12" viewBox="0 0 18 12" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M0 6h16M11 1l5 5-5 5"/></svg></a></span></span>
+        </div>
+      </div>
+      <div class="ctrl">
+        <div class="count" aria-hidden="true"><span id="count">01</span><small id="count-of">/ 07</small></div>
+        <div class="ticks" id="ticks" role="group" aria-label="Choose featured project"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="firm wrap screen" id="firm" data-dot="Firm" data-letter="A" aria-labelledby="firm-h">
+    <div class="chap"><span class="bub">A</span><span class="lab">Firm profile</span></div>
+    <div class="firm-grid">
+      <h2 id="firm-h" class="h2" data-reveal>Structural engineering built on an architect’s understanding of design</h2>
+      <div class="firm-copy" data-reveal>
+        <p>Stearn-Joglekar, Ltd. is a consulting structural engineering firm established in 1990, providing structural design services for commercial, institutional, higher education, industrial, infrastructure, retail, and mid- to high-rise residential projects. While the majority of our work involves new construction, we are equally recognized for our expertise in complex renovations, adaptive reuse, and Historic Landmark restoration projects throughout the Chicago region.</p>
+        <p>Our practice is built on the integration of architectural understanding with structural engineering excellence. With backgrounds in both architecture and structural engineering, we work closely with architects and owners to develop structural solutions that support the design vision while remaining efficient, constructible, and economical.</p>
+        <p>Stearn-Joglekar, Ltd. is a Licensed Professional Design Firm in the State of Illinois and a Certified Minority Business Enterprise (MBE) with the City of Chicago and the State of Illinois. Our portfolio includes award-winning projects for the Chicago Park District, the Chicago Transit Authority, public libraries, K-12 and higher education facilities, medical institutions, Chicago Public Schools, sports facilities, zoos and animal habitats, and Historic Landmark buildings.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="glance-s wrap screen" id="glance" data-dot="At a glance" data-letter="A" aria-labelledby="gl-h">
+    <div class="chap"><span class="bub">A</span><span class="lab">Firm at a glance</span></div>
+    <h2 id="gl-h" class="h2" style="margin-top:22px">Firm at a Glance</h2>
+    <div class="glance" data-reveal>
+      <div><b>1990</b><span>Founded in Chicago by Milind R. Joglekar and Howard C. Stearn</span></div>
+      <div><b>35+</b><span>Years of continuous structural engineering practice</span></div>
+      <div><b>&lt;10</b><span>Engineers, with a principal leading every project</span></div>
+      <div><b>MBE</b><span>Certified by the City of Chicago and the State of Illinois (CMS)</span></div>
+    </div>
+    <p class="creds-line">Also: Capital Development Board pre-approved · Licensed Professional Design Firm, State of Illinois</p>
+  </section>
+
+  <section class="expand" data-tone="dark" aria-label="Principal involvement">
+    <div class="expand-pin">
+      <div class="expand-img" id="ex-img"><img data-from="keller-center:1" alt="Forum atrium at the Keller Center, Harris School of Public Policy" loading="lazy"></div>
+      <div class="expand-txt" id="ex-txt">
+        <span class="lab">A boutique firm of fewer than ten engineers</span>
+        <p>Principal-level leadership is standard on every project, from concept through construction.</p>
+        <small>Keller Center, Harris School of Public Policy · Farr Associates</small>
+      </div>
+    </div>
+  </section>
+
+  <section class="featured screen" id="projects" data-dot="Selected projects" data-letter="B" aria-labelledby="fp-h">
+    <div class="wrap">
+      <div class="chap"><span class="bub">B</span><span class="lab">Selected projects</span></div>
+      <div class="sec-head">
+        <div><h2 id="fp-h" class="h2">Selected Projects</h2><p id="fp-sub">Featured projects for public, institutional and private owners.</p></div>
+        <div class="reel-nav"><button id="reel-prev" aria-label="Previous projects"><svg width="18" height="12" viewBox="0 0 18 12" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M18 6H2M7 1L2 6l5 5"/></svg></button><button id="reel-next" aria-label="Next projects"><svg width="18" height="12" viewBox="0 0 18 12" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M0 6h16M11 1l5 5-5 5"/></svg></button></div>
+      </div>
+    </div>
+    <div class="reel" id="reel" tabindex="0" aria-label="Selected projects, scroll sideways"></div>
+  </section>
+
+  <section class="archive wrap screen tall" id="all-projects" data-dot="All projects" data-letter="B" aria-labelledby="pj-h">
+    <div class="chap"><span class="bub sm">B</span><span class="lab">Project index</span></div>
+    <div class="pj-head">
+      <h2 id="pj-h" class="h2">All Projects<sup id="pj-count">81</sup></h2>
+      <div class="views" role="group" aria-label="Project view">
+        <button aria-pressed="true" data-view="grid">Grid</button>
+        <button aria-pressed="false" data-view="list">Index</button>
+      </div>
+    </div>
+    <div class="filters" id="filters" role="group" aria-label="Filter projects"></div>
+    <div id="pj-out" aria-live="polite"></div>
+  </section>
+  <div id="peek" aria-hidden="true"><img alt=""></div>
+
+  <section class="collab wrap screen" id="collaborators" data-dot="Collaborators" data-letter="B" aria-labelledby="co-h">
+    <div class="collab-head">
+      <h2 id="co-h" class="h2">Collaborators</h2>
+      <p>Architects and partners on the projects shown here.</p>
+    </div>
+    <p class="names" id="names" data-reveal></p>
+  </section>
+
+  <section class="services dark" id="services" data-dot="Services" data-letter="A" data-tone="dark" aria-labelledby="sv-h">
+    <div class="sv-grid">
+      <figure class="sv-media"><img data-from="dearborn-tower:1" alt="Dearborn Tower, an adaptive reuse of a historic 12-story cold storage building with seven new cast-in-place concrete floors" loading="lazy"><figcaption>Dearborn Tower · Chicago, Illinois</figcaption></figure>
+      <div class="sv-body">
+        <div class="chap"><span class="bub">A</span><span class="lab">Services</span></div>
+        <h2 id="sv-h" class="h2" data-reveal>Services</h2>
+        <div class="sv-group" data-reveal>
+          <h3>Complete structural engineering services <span class="bub sm">05</span></h3>
+          <ol>
+            <li><span>01</span>Conceptual planning and feasibility</li>
+            <li><span>02</span>Design development</li>
+            <li><span>03</span>Construction documents</li>
+            <li><span>04</span>Architectural coordination</li>
+            <li><span>05</span>Construction administration</li>
+          </ol>
+        </div>
+        <div class="sv-group" data-reveal>
+          <h3>Specialized structural engineering services <span class="bub sm">07</span></h3>
+          <ol>
+            <li><span>01</span>Structural design review</li>
+            <li><span>02</span>Value engineering</li>
+            <li><span>03</span>Analysis and review of existing structures</li>
+            <li><span>04</span>Structural connection design</li>
+            <li><span>05</span>Structural fabrication drawing review</li>
+            <li><span>06</span>Structural peer review</li>
+            <li><span>07</span>Structural inspections</li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="people wrap screen tall" id="people" data-dot="People" data-letter="C" aria-labelledby="pp-h">
+    <div class="chap"><span class="bub">C</span><span class="lab">People</span></div>
+    <div class="pp-head">
+      <h2 id="pp-h" class="h2">People</h2>
+      <p>A principal leads every project, ensuring responsive communication and continuity from concept through construction.</p>
+    </div>
+    <div id="pp-principals"></div>
+    <div class="pp-sub"><span class="lab">Project engineers</span></div>
+    <div id="pp-team"></div>
+  </section>
+
+  <section class="contact dark screen" id="contact" data-dot="Contact" data-letter="D" data-tone="dark" aria-labelledby="ct-h">
+    <div class="grid-lines" aria-hidden="true"><i style="left:var(--gut)"></i><b style="left:var(--gut)">A</b><i style="left:50%"></i><b style="left:50%">B</b></div>
+    <div class="wrap">
+      <div class="chap"><span class="bub">D</span><h2 class="lab" id="ct-h">Contact</h2></div>
+      <p class="ct-name" data-reveal>Stearn-Joglekar, Ltd.</p>
+      <p class="ct-sub">Consulting Structural Engineers</p>
+      <div class="ct-big" data-reveal>
+        <a href="tel:+13124611800">312-461-1800</a>
+        <a href="mailto:howard@stearnjoglekar.com">howard@stearnjoglekar.com</a>
+      </div>
+      <div class="ct-grid">
+        <div><span class="lab">Office</span>223 W. Jackson Blvd., Suite 1110<br>Chicago, Illinois 60606</div>
+        <div><span class="lab">Phone and web</span>312-461-1800<br>www.stearnjoglekar.com</div>
+        <div><span class="lab">Certifications</span>City of Chicago Certified MBE<br>State of Illinois (CMS) Certified MBE<br>Capital Development Board Pre-Approved</div>
+        <div><span class="lab">Licensing</span>Licensed Professional Design Firm, State of Illinois</div>
+      </div>
+    </div>
+  </section>
+</main>
+<aside class="owners-band" aria-labelledby="ow-h">
+  <div class="wrap">
+    <div class="ob-head"><h2 id="ow-h">Public owners we serve</h2><p>Representative public and institutional clients, with featured work.</p></div>
+    <div class="ow-grid" id="ow-grid"></div>
+  </div>
+</aside>
+<footer><div class="wrap"><span>© <span id="yr">2026</span> Stearn-Joglekar, Ltd.</span><span>Illinois Corporation Founded in 1990</span></div></footer>
+
+<div id="sheet" role="dialog" aria-modal="true" aria-labelledby="sh-title">
+  <div class="sh-body">
+    <div class="sh-top"><span class="sh-tag"><span class="bub sm" id="sh-n">01</span><span class="lab" id="sh-sec"></span></span><button class="sh-close" id="sh-close">Close <i><svg width="12" height="12" viewBox="0 0 12 12" stroke="currentColor" stroke-width="1.8"><path d="M1 1l10 10M11 1L1 11"/></svg></i></button></div>
+    <h2 id="sh-title"></h2>
+    <p class="sh-loc" id="sh-loc"></p>
+    <div class="sh-fig" id="sh-fig"></div>
+    <p class="sh-desc" id="sh-desc"></p>
+    <dl id="sh-facts"></dl>
+    <p class="sh-credit" id="sh-credit"></p>
+    <div class="sh-pn" id="sh-pn"></div>
+  </div>
+  <div class="sh-media" id="sh-media"></div>
+</div>
+
+<div id="concept">
+  <div class="cc-panel" id="cc-panel">
+    <p>Concept controls for this proposal draft. It only appears when photos are slow to load; replay it here to try the MIT-licensed thinking-orbs animations.</p>
+    <label>Loader orb
+      <select id="cc-state">
+        <option value="connecting">Connecting (truss)</option>
+        <option value="working">Working (orbits)</option>
+        <option value="searching">Searching (globe)</option>
+        <option value="weaving">Weaving</option>
+        <option value="solving">Solving</option>
+        <option value="composing">Composing</option>
+        <option value="listening">Listening</option>
+        <option value="breathing">Breathing</option>
+        <option value="shaping">Shaping</option>
+      </select>
+    </label>
+    <label>Orb ink
+      <select id="cc-tint"><option value="brass">Brass</option><option value="white">White</option><option value="teal">Teal</option></select>
+    </label>
+    <button class="cc-btn" id="cc-replay">Replay loader</button>
+  </div>
+  <button id="cc-toggle" aria-expanded="false" aria-controls="cc-panel"><i></i>Concept controls</button>
+</div>
+
+<script src="data.js"></script>
+<script>
+/* thinking-orbs engine v0.3.2, MIT License (c) Jakub Antalik. https://github.com/Jakubantalik/thinking-orbs */
+const ORB = (() => {
+function lerp(a, b, f) {
+  return a + (b - a) * f;
+}
+function frac(x) {
+  return x - Math.floor(x);
+}
+function vnoise(x, y) {
+  const xi = Math.floor(x);
+  const yi = Math.floor(y);
+  let fx = x - xi;
+  let fy = y - yi;
+  fx = fx * fx * (3 - 2 * fx);
+  fy = fy * fy * (3 - 2 * fy);
+  const a = hashD(xi, yi);
+  const b = hashD(xi + 1, yi);
+  const c = hashD(xi, yi + 1);
+  const d = hashD(xi + 1, yi + 1);
+  return a + (b - a) * fx + (c - a) * fy + (a - b - c + d) * fx * fy;
+}
+function hashD(a, b) {
+  const h = Math.sin(a * 12.9898 + b * 78.233) * 43758.5453;
+  return h - Math.floor(h);
+}
+function fibDir(i, n) {
+  const golden = Math.PI * (3 - Math.sqrt(5));
+  const y = 1 - 2 * (i + 0.5) / n;
+  const rad = Math.sqrt(1 - y * y);
+  const a = i * golden;
+  return [rad * Math.cos(a), y, rad * Math.sin(a)];
+}
+function angleDelta(a, b) {
+  return Math.atan2(Math.sin(a - b), Math.cos(a - b));
+}
+function makeProj(yaw, tilt, cx, cy, scale) {
+  const st = Math.sin(tilt);
+  const ct = Math.cos(tilt);
+  const sy = Math.sin(yaw);
+  const cyw = Math.cos(yaw);
+  return (x, y, z) => {
+    const x1 = x * cyw + z * sy;
+    const z1 = -x * sy + z * cyw;
+    const y1 = y * ct - z1 * st;
+    const z2 = y * st + z1 * ct;
+    return [cx + x1 * scale, cy - y1 * scale, z2];
+  };
+}
+function inkColor(w, alpha, dark, tint) {
+  if (!tint) {
+    const g = Math.round((dark ? 1 - w : w) * 255);
+    return `rgba(${g},${g},${g},${alpha})`;
+  }
+  const ramp = (c) => Math.round(dark ? c * (1 - w) : c + (255 - c) * w);
+  return `rgba(${ramp(tint.r)},${ramp(tint.g)},${ramp(tint.b)},${alpha})`;
+}
+function paint(ctx, dots, dark, rMin = 0.3, tint) {
+  for (const d of dots) {
+    const alpha = d.a ?? 1;
+    const w = Math.min(1, Math.max(0, d.white));
+    ctx.fillStyle = inkColor(w, alpha, dark, tint);
+    ctx.beginPath();
+    ctx.arc(d.x, d.y, d.r, 0, Math.PI * 2);
+    ctx.fill();
+  }
+}
+function paintLines(ctx, lines, dark, tint) {
+  for (const l of lines) {
+    const alpha = l.a ?? 1;
+    const w = Math.min(1, Math.max(0, l.white));
+    ctx.strokeStyle = inkColor(w, alpha, dark, tint);
+    ctx.lineWidth = l.w;
+    ctx.beginPath();
+    ctx.moveTo(l.x1, l.y1);
+    ctx.lineTo(l.x2, l.y2);
+    ctx.stroke();
+  }
+}
+function finalizeFrame(dots, lines, rMin = 0.3) {
+  const visible = [];
+  for (const d of dots) {
+    if ((d.a ?? 1) < 0.02) continue;
+    d.r = Math.max(rMin, d.r);
+    visible.push(d);
+  }
+  visible.sort((a, b) => a.z - b.z);
+  return { dots: visible, lines: lines.filter((l) => (l.a ?? 1) >= 0.02) };
+}
+function paintFrame(ctx, frame, dark, tint) {
+  if (frame.lines.length) paintLines(ctx, frame.lines, dark, tint);
+  paint(ctx, frame.dots, dark, 0.3, tint);
+}
+function radiusScale(size, pow) {
+  return (size / 300) ** pow;
+}
+const COUNT_PAIRS = [
+  ["latRings", "lonDensity"],
+  ["rings", "lonDensity"],
+  ["lanes", "segs"]
+];
+const COUNT_KEYS = ["orbitN", "ghostN", "nodeN", "strandN", "signals"];
+const ICON_DENSITY_KEYS = ["iconD"];
+const RADIUS_KEYS = [
+  "rBase",
+  "rDepth",
+  "rActive",
+  "rDot",
+  "ghostR",
+  "partR",
+  "partRDepth",
+  "nodeR",
+  "nodeRDepth"
+];
+function scaleCounts(opts, scale) {
+  const out = { ...opts };
+  const done = /* @__PURE__ */ new Set();
+  const rt = Math.sqrt(scale);
+  for (const [a, b] of COUNT_PAIRS) {
+    const va = out[a];
+    const vb = out[b];
+    if (va != null && vb != null && !done.has(a) && !done.has(b)) {
+      out[a] = Math.max(2, Math.round(va * rt));
+      out[b] = Math.max(2, Math.round(vb * rt));
+      done.add(a);
+      done.add(b);
+    }
+  }
+  for (const k of COUNT_KEYS) {
+    const v = out[k];
+    if (v != null && v !== 0 && !done.has(k)) out[k] = Math.max(1, Math.round(v * scale));
+  }
+  for (const k of ICON_DENSITY_KEYS) {
+    const v = out[k];
+    if (v != null) out[k] = Math.max(0.02, v * scale);
+  }
+  return out;
+}
+function scaleRadii(opts, scale) {
+  const out = { ...opts };
+  for (const k of RADIUS_KEYS) {
+    const v = out[k];
+    if (v != null) out[k] = v * scale;
+  }
+  out.rSizeMul = (out.rSizeMul ?? 1) * scale;
+  return out;
+}
+function countDots(opts) {
+  let total = 0;
+  const done = /* @__PURE__ */ new Set();
+  for (const [a, b] of COUNT_PAIRS) {
+    const va = opts[a];
+    const vb = opts[b];
+    if (va != null && vb != null && !done.has(a) && !done.has(b)) {
+      total += va * vb;
+      done.add(a);
+      done.add(b);
+    }
+  }
+  for (const k of COUNT_KEYS) {
+    const v = opts[k];
+    if (v != null && v !== 0 && !done.has(k)) total += v;
+  }
+  return Math.round(total);
+}
+const BASE_PROFILES = {
+  globe: {
+    latRings: 17,
+    lonDensity: 44,
+    rBase: 0.6,
+    rDepth: 1.7,
+    rBoost: 1,
+    inkFar: 0.62,
+    inkSpan: 0.54,
+    rsPow: 0.6,
+    rMin: 0.3
+  },
+  orbits: {
+    orbitN: 12,
+    ghostN: 40,
+    ghostR: 0.9,
+    ghostA: 0.5,
+    particles: 3,
+    partR: 1.2,
+    partRDepth: 1.6,
+    rsPow: 0.6,
+    rMin: 0.3
+  },
+  rubik: {
+    latRings: 15,
+    lonDensity: 40,
+    moveCount: 14,
+    rBase: 0.6,
+    rDepth: 1.7,
+    rActive: 0.3,
+    inkFar: 0.62,
+    inkSpan: 0.54,
+    rsPow: 0.6,
+    rMin: 0.3
+  },
+  wave: {
+    rings: 15,
+    lonDensity: 40,
+    rBase: 0.6,
+    rDepth: 1.7,
+    rsPow: 0.6,
+    rMin: 0.3
+  },
+  web: {
+    nodeN: 30,
+    thr: 0.72,
+    signals: 5,
+    nodeR: 1.4,
+    nodeRDepth: 1.8,
+    lineW: 0.8,
+    rsPow: 0.6,
+    rMin: 0.3
+  },
+  braid: {
+    strandN: 52,
+    turns: 3,
+    ghostN: 150,
+    rBase: 1.2,
+    rDepth: 1.8,
+    rsPow: 0.6,
+    rMin: 0.3
+  },
+  ribbon: {
+    lanes: 5,
+    segs: 88,
+    ghostN: 150,
+    rBase: 1.1,
+    rDepth: 1.7,
+    rsPow: 0.6,
+    rMin: 0.3
+  },
+  // ring shares ribbon's painter; faceOn cancels the camera tilt and moves
+  // the undulation onto the radius, and there is no ghost sphere behind it
+  ring: {
+    lanes: 5,
+    segs: 88,
+    ghostN: 0,
+    faceOn: 1,
+    rBase: 1.1,
+    rDepth: 1.7,
+    rsPow: 0.6,
+    rMin: 0.3
+  },
+  morph: {
+    rDot: 0.021,
+    iconD: 1,
+    rMin: 0.25
+  }
+};
+const frameBraid = (size, t, o) => {
+  const cx = size / 2;
+  const cy = size / 2;
+  const R = size / 2 * 0.76;
+  const pt = makeProj(t * 0.4, 0.3, cx, cy, 1);
+  const rs = radiusScale(size, o.rsPow ?? 0.6);
+  const dots = [];
+  const ghostN = o.ghostN ?? 150;
+  for (let i = 0; i < ghostN; i++) {
+    const d = fibDir(i, ghostN);
+    const [px, py, z] = pt(d[0] * R, d[1] * R, d[2] * R);
+    const depth = (z / R + 1) / 2;
+    dots.push({ x: px, y: py, z, r: 0.8 * rs, white: 0.78, a: 0.1 + 0.22 * depth });
+  }
+  const strandN = o.strandN ?? 52;
+  const turns = o.turns ?? 3;
+  for (let s = 0; s < 3; s++) {
+    const phase = s / 3 * 2 * Math.PI;
+    for (let i = 0; i < strandN; i++) {
+      const u = (frac(i / strandN + t * 0.045) * 2 - 1) * 0.96;
+      const surf = Math.sqrt(Math.max(0, 1 - u * u));
+      const endFade = Math.min(1, (1 - Math.abs(u)) / 0.1);
+      const a = u * Math.PI * turns + phase;
+      const weave = 1 + 0.075 * Math.sin(u * Math.PI * turns * 2 + phase * 2 + t * 0.8);
+      const rr = surf * R * weave;
+      const [px, py, zr] = pt(Math.cos(a) * rr, u * R * weave, Math.sin(a) * rr);
+      const depth = (zr / R + 1) / 2;
+      dots.push({
+        x: px,
+        y: py,
+        z: zr,
+        r: ((o.rBase ?? 1.2) + (o.rDepth ?? 1.8) * depth) * rs,
+        white: 0.55 - 0.45 * depth,
+        a: endFade * (0.45 + 0.55 * depth)
+      });
+    }
+  }
+  return finalizeFrame(dots, [], o.rMin);
+};
+function solveCycle(time, count, slotDur, rest) {
+  const cyc = 2 * count * slotDur + rest;
+  const tc = time % cyc;
+  const amount = new Array(count).fill(0);
+  let active = -1;
+  if (tc < 2 * count * slotDur) {
+    const slot = Math.floor(tc / slotDur);
+    const p = (tc - slot * slotDur) / slotDur;
+    const cl = Math.min(1, p / 0.7);
+    const ep = 1 - (1 - cl) ** 3;
+    if (slot < count) {
+      for (let i = 0; i < slot; i++) amount[i] = 1;
+      amount[slot] = ep;
+      active = slot;
+    } else {
+      const u = 2 * count - 1 - slot;
+      for (let i = 0; i < u; i++) amount[i] = 1;
+      amount[u] = 1 - ep;
+      active = u;
+    }
+  }
+  return { amount, active };
+}
+function applyMoves(pt3, moves, sc) {
+  let [x, y, z] = pt3;
+  let inActive = false;
+  for (let i = 0; i < moves.length; i++) {
+    if (sc.amount[i] <= 0) continue;
+    const mv = moves[i];
+    const coord = mv.axis === 0 ? x : mv.axis === 1 ? y : z;
+    if (coord < mv.lo || coord >= mv.hi) continue;
+    if (i === sc.active) inActive = true;
+    const a = mv.ang * sc.amount[i];
+    const ca = Math.cos(a);
+    const sa = Math.sin(a);
+    if (mv.axis === 0) {
+      const y2 = y * ca - z * sa;
+      z = y * sa + z * ca;
+      y = y2;
+    } else if (mv.axis === 1) {
+      const x2 = x * ca + z * sa;
+      z = -x * sa + z * ca;
+      x = x2;
+    } else {
+      const x2 = x * ca - y * sa;
+      y = x * sa + y * ca;
+      x = x2;
+    }
+  }
+  return [x, y, z, inActive];
+}
+function makeMoves(count) {
+  const moves = [];
+  for (let i = 0; i < count; i++) {
+    const axis = Math.min(2, Math.floor(hashD(i, 2.3) * 3));
+    const lo = -1 + 0.5 * Math.min(3, Math.floor(hashD(i, 5.9) * 4));
+    const dir = hashD(i, 7.7) < 0.5 ? 1 : -1;
+    moves.push({ axis, lo, hi: lo + 0.5, ang: dir * Math.PI / 2 });
+  }
+  return moves;
+}
+const frameGlobe = (size, t, o) => {
+  const spin = 0.5;
+  const cx = size / 2;
+  const cy = size / 2;
+  const radius = size / 2 * 0.82;
+  const tilt = 0.4 + 0.06 * Math.sin(t * 0.35);
+  const pt = makeProj(t * spin, tilt, cx, cy, radius);
+  const scan = t * (spin + (1.7 - spin) * (o.scanMul ?? 1));
+  const rs = radiusScale(size, o.rsPow ?? 0.6);
+  const dimBase = o.dimBase ?? 1;
+  const dots = [];
+  const latRings = o.latRings ?? 17;
+  const lonDensity = o.lonDensity ?? 44;
+  for (let li = 0; li <= latRings; li++) {
+    const lat = -Math.PI / 2 + li / latRings * Math.PI;
+    const cosLat = Math.cos(lat);
+    const sinLat = Math.sin(lat);
+    const lonCount = Math.max(1, Math.round(Math.abs(cosLat) * lonDensity));
+    for (let lj = 0; lj < lonCount; lj++) {
+      const lon = lj / lonCount * 2 * Math.PI;
+      const [px, py, z] = pt(cosLat * Math.cos(lon), sinLat, cosLat * Math.sin(lon));
+      const depth = (z + 1) / 2;
+      const d = angleDelta(lon + t * spin, scan);
+      const boost = Math.exp(-(d * d) / 0.18) * Math.max(0, z);
+      dots.push({
+        x: px,
+        y: py,
+        z,
+        r: ((o.rBase ?? 0.6) + (o.rDepth ?? 1.7) * depth + (o.rBoost ?? 1) * boost) * rs,
+        white: (o.inkFar ?? 0.62) - (o.inkSpan ?? 0.54) * depth,
+        // dimBase < 1 fades un-scanned dots so the meridian reads clearly
+        a: dimBase + (1 - dimBase) * Math.min(1, boost)
+      });
+    }
+  }
+  return finalizeFrame(dots, [], o.rMin);
+};
+const frameRubik = (size, t, o) => {
+  const cx = size / 2;
+  const cy = size / 2;
+  const R = size / 2 * 0.82;
+  const pt = makeProj(t * 0.55, 0.35 + 0.1 * Math.sin(t * 0.9), cx, cy, R);
+  const rs = radiusScale(size, o.rsPow ?? 0.6);
+  const moveCount = o.moveCount ?? 14;
+  const moves = makeMoves(moveCount);
+  const sc = solveCycle(t, moveCount, 0.42, 1.2);
+  const dots = [];
+  const latRings = o.latRings ?? 15;
+  const lonDensity = o.lonDensity ?? 40;
+  for (let li = 0; li <= latRings; li++) {
+    const lat = -Math.PI / 2 + li / latRings * Math.PI;
+    const cosLat = Math.cos(lat);
+    const sinLat = Math.sin(lat);
+    const lonCount = Math.max(1, Math.round(Math.abs(cosLat) * lonDensity));
+    for (let lj = 0; lj < lonCount; lj++) {
+      const lon = lj / lonCount * 2 * Math.PI;
+      const [x, y, z, inActive] = applyMoves([cosLat * Math.cos(lon), sinLat, cosLat * Math.sin(lon)], moves, sc);
+      const [px, py, zr] = pt(x, y, z);
+      const depth = (zr + 1) / 2;
+      dots.push({
+        x: px,
+        y: py,
+        z: zr,
+        r: ((o.rBase ?? 0.6) + (o.rDepth ?? 1.7) * depth + (inActive ? o.rActive ?? 0.3 : 0)) * rs,
+        white: (o.inkFar ?? 0.62) - (o.inkSpan ?? 0.54) * depth - (inActive ? 0.14 : 0)
+      });
+    }
+  }
+  return finalizeFrame(dots, [], o.rMin);
+};
+const frameWave = (size, t, o) => {
+  const cx = size / 2;
+  const cy = size / 2;
+  const R = size / 2 * 0.874;
+  const pt = makeProj(t * 0.18, 0.38, cx, cy, 1);
+  const rs = radiusScale(size, o.rsPow ?? 0.6);
+  const dots = [];
+  const rings = o.rings ?? 15;
+  const lonDensity = o.lonDensity ?? 40;
+  for (let ri = 0; ri <= rings; ri++) {
+    const lat = -Math.PI / 2 + ri / rings * Math.PI;
+    const cosLat = Math.cos(lat);
+    const sinLat = Math.sin(lat);
+    const w = 0.62 * Math.sin(t * 2.1 - ri * 0.52) + 0.38 * Math.sin(t * 1.27 + ri * 0.83);
+    const rr = R * (0.88 + 0.105 * w);
+    const lonCount = Math.max(1, Math.round(Math.abs(cosLat) * lonDensity));
+    for (let lj = 0; lj < lonCount; lj++) {
+      const lon = lj / lonCount * 2 * Math.PI;
+      const [px, py, z] = pt(cosLat * Math.cos(lon) * rr, sinLat * rr, cosLat * Math.sin(lon) * rr);
+      const depth = (z / R + 1) / 2;
+      const crest = Math.max(0, w);
+      dots.push({
+        x: px,
+        y: py,
+        z,
+        r: ((o.rBase ?? 0.6) + (o.rDepth ?? 1.7) * depth) * (1 + 0.4 * crest) * rs,
+        white: 0.66 - 0.56 * depth - 0.1 * crest
+      });
+    }
+  }
+  return finalizeFrame(dots, [], o.rMin);
+};
+function smoothE(x) {
+  return x * x * (3 - 2 * x);
+}
+function polyPath(verts) {
+  const V = verts.length;
+  const L = [];
+  let total = 0;
+  for (let i = 0; i < V; i++) {
+    const a = verts[i];
+    const b = verts[(i + 1) % V];
+    const l = Math.hypot(b[0] - a[0], b[1] - a[1]);
+    L.push(l);
+    total += l;
+  }
+  return (f) => {
+    let target = f * total;
+    let i = 0;
+    while (target > L[i] && i < V - 1) {
+      target -= L[i];
+      i++;
+    }
+    const a = verts[i];
+    const b = verts[(i + 1) % V];
+    const ff = L[i] ? Math.min(1, target / L[i]) : 0;
+    return [a[0] + (b[0] - a[0]) * ff, a[1] + (b[1] - a[1]) * ff];
+  };
+}
+const CIRCLE = (f) => {
+  const a = -Math.PI / 2 + f * 2 * Math.PI;
+  return [Math.cos(a) * 0.24, Math.sin(a) * 0.24];
+};
+const TRIANGLE = polyPath([
+  [0, -0.26],
+  [0.24, 0.16],
+  [-0.24, 0.16]
+]);
+const SQUARE = polyPath([
+  [0, -0.2],
+  [0.2, -0.2],
+  [0.2, 0.2],
+  [-0.2, 0.2],
+  [-0.2, -0.2]
+]);
+const CYCLE = [CIRCLE, TRIANGLE, SQUARE];
+function morphN(d) {
+  return Math.max(6, Math.round(34 * d));
+}
+const HOLD = 1.4;
+const MORPH = 0.9;
+const SEG = HOLD + MORPH;
+const frameMorph = (size, t, o) => {
+  const K = CYCLE.length;
+  const tc = t % (SEG * K);
+  const held = o.shape != null && o.shape >= 0 && o.shape < K ? Math.floor(o.shape) : -1;
+  const k = held >= 0 ? held : Math.floor(tc / SEG);
+  const local = held >= 0 ? t % SEG : tc - k * SEG;
+  const m = held >= 0 ? 0 : local > HOLD ? smoothE((local - HOLD) / MORPH) : 0;
+  const sprd = o.spread ?? 1;
+  const pA = CYCLE[k];
+  const pB = held >= 0 ? pA : CYCLE[(k + 1) % K];
+  const M = 160;
+  const pts = [];
+  for (let i = 0; i < M; i++) {
+    const f = i / M;
+    const a = pA(f);
+    const b = pB(f);
+    pts.push([(a[0] + (b[0] - a[0]) * m) * sprd, (a[1] + (b[1] - a[1]) * m) * sprd]);
+  }
+  const L = [];
+  let total = 0;
+  for (let i = 0; i < M; i++) {
+    const a = pts[i];
+    const b = pts[(i + 1) % M];
+    const l = Math.hypot(b[0] - a[0], b[1] - a[1]);
+    L.push(l);
+    total += l;
+  }
+  const n = morphN(o.iconD ?? 1);
+  const re = (o.rDot ?? 0.021) * 1.35 * sprd;
+  const pulse = 1 + 0.02 * Math.sin(local * 3.1);
+  const dots = [];
+  const c2 = size / 2;
+  let seg = 0;
+  let acc = 0;
+  for (let k2 = 0; k2 < n; k2++) {
+    const target = k2 / n * total;
+    while (acc + L[seg] < target && seg < M - 1) {
+      acc += L[seg];
+      seg++;
+    }
+    const a = pts[seg];
+    const b = pts[(seg + 1) % M];
+    const f = L[seg] ? Math.min(1, (target - acc) / L[seg]) : 0;
+    const x = (a[0] + (b[0] - a[0]) * f) * pulse;
+    const y = (a[1] + (b[1] - a[1]) * f) * pulse;
+    dots.push({
+      x: c2 + x * size,
+      y: c2 + y * size,
+      z: 0,
+      r: Math.max(0.35, re * size),
+      white: 0.1
+    });
+  }
+  return finalizeFrame(dots, [], o.rMin);
+};
+const frameOrbits = (size, t, o) => {
+  const cx = size / 2;
+  const cy = size / 2;
+  const R = size / 2 * 0.82;
+  const pt = makeProj(t * 0.12, 0.3, cx, cy, 1);
+  const rs = radiusScale(size, o.rsPow ?? 0.6);
+  const dots = [];
+  const orbitN = o.orbitN ?? 12;
+  const ghostN = o.ghostN ?? 40;
+  const particles = o.particles ?? 3;
+  for (let orb = 0; orb < orbitN; orb++) {
+    const h1 = hashD(orb, 1.7);
+    const h2 = hashD(orb, 5.2);
+    const h3 = hashD(orb, 8.9);
+    const ro = R * (0.45 + 0.52 * h1);
+    const th = h1 * 2 * Math.PI;
+    const phi = Math.acos(2 * h2 - 1);
+    const nx = Math.sin(phi) * Math.cos(th);
+    const ny = Math.cos(phi);
+    const nz = Math.sin(phi) * Math.sin(th);
+    let ux = -ny;
+    let uy = nx;
+    const uz = 0;
+    const ul = Math.max(1e-6, Math.sqrt(ux * ux + uy * uy));
+    ux /= ul;
+    uy /= ul;
+    const vx = ny * uz - nz * uy;
+    const vy = nz * ux - nx * uz;
+    const vz = nx * uy - ny * ux;
+    const speed = (0.25 + 0.55 * h3) * (h3 > 0.5 ? 1 : -1);
+    for (let k = 0; k < ghostN; k++) {
+      const a = k / ghostN * 2 * Math.PI;
+      const [px, py, z] = pt(
+        (ux * Math.cos(a) + vx * Math.sin(a)) * ro,
+        (uy * Math.cos(a) + vy * Math.sin(a)) * ro,
+        (uz * Math.cos(a) + vz * Math.sin(a)) * ro
+      );
+      const depth = (z / ro + 1) / 2;
+      dots.push({
+        x: px,
+        y: py,
+        z,
+        r: (o.ghostR ?? 0.9) * rs,
+        white: 0.72,
+        a: (o.ghostA ?? 0.5) * (0.4 + 0.6 * depth)
+      });
+    }
+    for (let m = 0; m < particles; m++) {
+      const a = t * speed + m / particles * 2 * Math.PI + h2 * 6;
+      const [px, py, z] = pt(
+        (ux * Math.cos(a) + vx * Math.sin(a)) * ro,
+        (uy * Math.cos(a) + vy * Math.sin(a)) * ro,
+        (uz * Math.cos(a) + vz * Math.sin(a)) * ro
+      );
+      const depth = (z / ro + 1) / 2;
+      dots.push({
+        x: px,
+        y: py,
+        z,
+        r: ((o.partR ?? 1.2) + (o.partRDepth ?? 1.6) * depth) * rs,
+        white: 0.3 - 0.22 * depth
+      });
+    }
+  }
+  return finalizeFrame(dots, [], o.rMin);
+};
+const frameRibbon = (size, t, o) => {
+  const cx = size / 2;
+  const cy = size / 2;
+  const R = size / 2 * 0.78;
+  const spin = o.spin ?? 1;
+  const camTilt = 0.3;
+  const pt = makeProj(t * 0.1 * spin, camTilt, cx, cy, 1);
+  const rs = radiusScale(size, o.rsPow ?? 0.6);
+  const dots = [];
+  const ghostN = o.ghostN ?? 150;
+  for (let i = 0; i < ghostN; i++) {
+    const d = fibDir(i, ghostN);
+    const [px, py, z] = pt(d[0] * R, d[1] * R, d[2] * R);
+    const depth = (z / R + 1) / 2;
+    dots.push({ x: px, y: py, z, r: 0.8 * rs, white: 0.78, a: 0.1 + 0.22 * depth });
+  }
+  const ya = t * 0.24 * spin;
+  const ta = o.faceOn ? -camTilt : 0.55 + 0.3 * Math.sin(t * 0.18) * spin;
+  const ux = Math.cos(ya);
+  const uy = 0;
+  const uz = Math.sin(ya);
+  const vx = -uz * Math.sin(ta);
+  const vy = Math.cos(ta);
+  const vz = ux * Math.sin(ta);
+  const nx = uy * vz - uz * vy;
+  const ny = uz * vx - ux * vz;
+  const nz = ux * vy - uy * vx;
+  const wobAmp = 0.23 * (o.wobMul ?? 1);
+  const baseR = o.faceOn ? R / (1 + 0.85 * wobAmp) : R;
+  const baseLanes = o.lanes ?? 5;
+  const segs = o.segs ?? 88;
+  const lanes = Math.max(1, Math.round(baseLanes * (o.bandMul ?? 1)));
+  for (let w = 0; w < lanes; w++) {
+    const laneOff = (w - (lanes - 1) / 2) * 0.075;
+    const edge = Math.abs(w - (lanes - 1) / 2) / Math.max(1, (lanes - 1) / 2);
+    for (let k = 0; k < segs; k++) {
+      const a = k / segs * 2 * Math.PI;
+      const wob = (0.16 * Math.sin(a * 3 - t * 1.7 + w * 0.22) + 0.07 * Math.sin(a * 5 + t * 1.1)) * (o.wobMul ?? 1);
+      const radial = o.faceOn ? 1 + wob : 1;
+      const off = o.faceOn ? laneOff : laneOff + wob;
+      const x = ux * Math.cos(a) + vx * Math.sin(a) + nx * off;
+      const y = uy * Math.cos(a) + vy * Math.sin(a) + ny * off;
+      const z = uz * Math.cos(a) + vz * Math.sin(a) + nz * off;
+      const l = Math.sqrt(x * x + y * y + z * z);
+      const rr = baseR * radial;
+      const [px, py, zr] = pt(x / l * rr, y / l * rr, z / l * rr);
+      const depth = (zr / R + 1) / 2;
+      dots.push({
+        x: px,
+        y: py,
+        z: zr,
+        r: ((o.rBase ?? 1.1) + (o.rDepth ?? 1.7) * depth) * (1 - 0.25 * edge) * rs,
+        white: 0.52 - 0.44 * depth + 0.18 * edge,
+        a: 0.4 + 0.6 * depth
+      });
+    }
+  }
+  return finalizeFrame(dots, [], o.rMin);
+};
+const frameWeb = (size, t, o) => {
+  const cx = size / 2;
+  const cy = size / 2;
+  const R = size / 2 * 0.8 * (o.spread ?? 1);
+  const pt = makeProj(t * 0.12, 0.32, cx, cy, R);
+  const rs = radiusScale(size, o.rsPow ?? 0.6);
+  const nodeN = o.nodeN ?? 30;
+  const thr = o.thr ?? 0.72;
+  const nodeR = o.nodeR ?? 1.4;
+  const nodeRDepth = o.nodeRDepth ?? 1.8;
+  const nodes = [];
+  for (let i = 0; i < nodeN; i++) {
+    const d = fibDir(i, nodeN);
+    const x = d[0] + 0.3 * (vnoise(i * 0.31 + 9, t * 0.24) - 0.5) * 2;
+    const y = d[1] + 0.3 * (vnoise(i * 0.53 + 27, t * 0.21) - 0.5) * 2;
+    const z = d[2] + 0.3 * (vnoise(i * 0.77 + 55, t * 0.27) - 0.5) * 2;
+    const l = Math.sqrt(x * x + y * y + z * z);
+    nodes.push([x / l, y / l, z / l]);
+  }
+  const lines = [];
+  const dots = [];
+  for (let i = 0; i < nodeN; i++) {
+    for (let j = i + 1; j < nodeN; j++) {
+      const dx = nodes[i][0] - nodes[j][0];
+      const dy = nodes[i][1] - nodes[j][1];
+      const dz = nodes[i][2] - nodes[j][2];
+      const dist = Math.sqrt(dx * dx + dy * dy + dz * dz);
+      if (dist >= thr) continue;
+      const [x1, y1, z1] = pt(nodes[i][0], nodes[i][1], nodes[i][2]);
+      const [x2, y2, z2] = pt(nodes[j][0], nodes[j][1], nodes[j][2]);
+      const depth = ((z1 + z2) / 2 + 1) / 2;
+      lines.push({
+        x1,
+        y1,
+        x2,
+        y2,
+        white: 0.42,
+        a: (1 - dist / thr) * (0.3 + 0.55 * depth),
+        w: Math.max(0.6, (o.lineW ?? 0.8) * rs)
+      });
+    }
+  }
+  for (let i = 0; i < nodeN; i++) {
+    const [px, py, z] = pt(nodes[i][0], nodes[i][1], nodes[i][2]);
+    const depth = (z + 1) / 2;
+    const pulse = 1 + 0.25 * Math.sin(t * 1.4 + i * 2.7);
+    dots.push({
+      x: px,
+      y: py,
+      z,
+      r: (nodeR + nodeRDepth * depth) * pulse * rs,
+      white: 0.55 - 0.45 * depth
+    });
+  }
+  const signals = o.signals ?? 5;
+  for (let s = 0; s < signals; s++) {
+    const seg = Math.floor(t * 0.55 + s * 7.31);
+    const a = Math.floor(hashD(seg, s * 3.1 + 1.7) * nodeN);
+    const b = Math.floor(hashD(seg, s * 5.7 + 4.2) * nodeN);
+    if (a === b) continue;
+    const f = frac(t * 0.55 + s * 7.31);
+    const x = lerp(nodes[a][0], nodes[b][0], f);
+    const y = lerp(nodes[a][1], nodes[b][1], f);
+    const z = lerp(nodes[a][2], nodes[b][2], f);
+    const l = Math.max(1e-6, Math.sqrt(x * x + y * y + z * z));
+    const [px, py, zr] = pt(x / l, y / l, z / l);
+    const depth = (zr + 1) / 2;
+    dots.push({
+      x: px,
+      y: py,
+      z: zr,
+      r: (nodeR * 1.5 + nodeRDepth * depth) * rs,
+      white: 0.05,
+      a: 0.5 + 0.5 * depth
+    });
+  }
+  return finalizeFrame(dots, lines, o.rMin);
+};
+const MODE_FRAMES = {
+  orbits: frameOrbits,
+  globe: frameGlobe,
+  rubik: frameRubik,
+  wave: frameWave,
+  web: frameWeb,
+  braid: frameBraid,
+  ribbon: frameRibbon,
+  // ring shares ribbon's geometry — the `faceOn` profile flag switches it
+  ring: frameRibbon,
+  morph: frameMorph
+};
+const MODE_DRAWS = Object.fromEntries(
+  Object.entries(MODE_FRAMES).map(([key, frame]) => [
+    key,
+    (ctx, size, t, dark, opts) => paintFrame(ctx, frame(size, t, opts), dark)
+  ])
+);
+const STATE_TO_MODE = {
+  working: "orbits",
+  searching: "globe",
+  solving: "rubik",
+  listening: "wave",
+  connecting: "web",
+  weaving: "braid",
+  composing: "ribbon",
+  breathing: "ring",
+  shaping: "morph"
+};
+const PRESETS = {
+  orbits: {
+    64: { speed: 1.885, count: 1, size: 1 },
+    32: { speed: 2.9072, count: 0.4251, size: 1.6849 },
+    20: { speed: 3.9, count: 0.238, size: 2.4 }
+  },
+  globe: {
+    64: { speed: 2.015, count: 0.42, size: 1.15, extra: { scanMul: 4.08, dimBase: 0.45 } },
+    32: { speed: 2.3803, count: 0.1839, size: 1.4769, extra: { scanMul: 4.2301, dimBase: 0.45 } },
+    20: { speed: 2.665, count: 0.105, size: 1.75, extra: { scanMul: 4.335, dimBase: 0.45 } }
+  },
+  rubik: {
+    64: { speed: 1.82, count: 0.35, size: 1.05 },
+    32: { speed: 1.8964, count: 0.1537, size: 1.4951 },
+    20: { speed: 1.95, count: 0.088, size: 1.9 }
+  },
+  wave: {
+    64: { speed: 4.388, count: 0.341, size: 1 },
+    32: { speed: 4.1512, count: 0.169, size: 1.3232 },
+    20: { speed: 3.998, count: 0.105, size: 1.6 }
+  },
+  web: {
+    64: { speed: 3.315, count: 1.35, size: 0.95 },
+    32: { speed: 5.0104, count: 0.4942, size: 1.2571 },
+    20: { speed: 6.63, count: 0.25, size: 1.52 }
+  },
+  braid: {
+    64: { speed: 1.625, count: 0.5, size: 1 },
+    32: { speed: 2.2234, count: 0.2056, size: 1.2011 },
+    20: { speed: 2.75, count: 0.1125, size: 1.36 }
+  },
+  ribbon: {
+    64: { speed: 2.34, count: 0.25, size: 0.85, extra: { spin: 0, bandMul: 3.9, wobMul: 1 } },
+    32: { speed: 2.7776, count: 0.0969, size: 0.9766, extra: { spin: 0, bandMul: 4.49, wobMul: 1 } },
+    20: { speed: 3.12, count: 0.051, size: 1.073, extra: { spin: 0, bandMul: 4.94, wobMul: 1 } }
+  },
+  ring: {
+    64: { speed: 3.24, count: 0.25, size: 0.956, extra: { spin: 0, bandMul: 3.627, wobMul: 0.368 } },
+    32: { speed: 3.5517, count: 0.0678, size: 1.31, extra: { spin: 0, bandMul: 3.8265, wobMul: 0.4751 } },
+    20: { speed: 3.78, count: 0.028, size: 1.622, extra: { spin: 0, bandMul: 3.968, wobMul: 0.565 } }
+  },
+  morph: {
+    64: { speed: 2.405, count: 0.702, size: 0.395, extra: { spread: 1.45 } },
+    32: { speed: 2.2057, count: 0.5937, size: 0.6916, extra: { spread: 1.45 } },
+    20: { speed: 2.08, count: 0.53, size: 1.011, extra: { spread: 1.45 } }
+  }
+};
+const cache = /* @__PURE__ */ new Map();
+function resolvePreset(state, size) {
+  const key = `${state}-${size}`;
+  const hit = cache.get(key);
+  if (hit) return hit;
+  const mode = STATE_TO_MODE[state];
+  const preset = PRESETS[mode][size];
+  let opts = { ...BASE_PROFILES[mode] };
+  if (preset.count !== 1) opts = scaleCounts(opts, preset.count);
+  if (preset.size !== 1) opts = scaleRadii(opts, preset.size);
+  if (preset.extra) opts = { ...opts, ...preset.extra };
+  const resolved = { mode, speed: preset.speed, opts };
+  cache.set(key, resolved);
+  return resolved;
+}
+
+return { MODE_FRAMES, resolvePreset, paintFrame };
+})();
+</script>
+<script>
+{
+const $ = (s, r = document) => r.querySelector(s);
+const $$ = (s, r = document) => [...r.querySelectorAll(s)];
+const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const pad = n => String(n).padStart(2, '0');
+const store = { get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }, set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} } };
+
+const SECTORS = ['Civic & Cultural', 'Education', 'Residential', 'Commercial', 'Renovation & Restoration'];
+const P = window.SJ_PROJECTS.slice().sort((a, b) => (a.featured || 999) - (b.featured || 999) || SECTORS.indexOf(a.sector) - SECTORS.indexOf(b.sector));
+const byId = Object.fromEntries(P.map(p => [p.id, p]));
+const FEAT = P.filter(p => p.featured);
+const fact = (p, k) => (p.facts.find(f => f[0] === k) || [])[1] || '';
+
+/* [project id, which of its photos] so every photo is stored once */
+const HERO = [
+  ['mccormick-event-center-development', 0],
+  ['obama-presidential-center', 0],
+  ['keller-center', 0],
+  ['champaign-public-library', 1],
+  ['peoples-gas-central-shop-and-north-shop', 0],
+  ['molext-corporation-headquarters', 0],
+  ['comed-rec-center-at-addams-park', 0],
+].filter(([id, k]) => byId[id] && byId[id].imgs[k]).map(([id, k]) => [id, byId[id].imgs[k]]);
+$$('img[data-from]').forEach(img => { const [id, k] = img.dataset.from.split(':'); if (byId[id]) img.src = byId[id].imgs[+k]; });
+
+const OWNERS = [
+  ['Chicago Park District', [['ComEd Rec Center at Addams Park', 'comed-rec-center-at-addams-park'], ['Morgan Park Sports Arena', 'morgan-park-sports-arena'], ['Garfield Park Field House restoration', 'garfield-park-field-house']]],
+  ['Chicago Public Schools', [['South Loop Elementary School', 'south-loop-elementary'], ['Belmont Cragin Elementary School', 'belmont-cragin-elementary-school'], ['Coonley Elementary School', 'coonley-elementary']]],
+  ['Chicago Housing Authority', [['Edith Spurlock Apartments', 'edith-spurlock-apartments']]],
+  ['Metropolitan Pier and Exposition Authority', [['McCormick Place Event Center', 'mccormick-event-center-development']]],
+  ['City of Evanston', [['Robert Crown Community Center', 'robert-crown-community-center']]],
+  ['City of Champaign', [['Champaign Public Library', 'champaign-public-library']]],
+  ['University of Illinois Urbana-Champaign', [['Undergraduate Library', 'uiuc-undergraduate-library'], ['Huff Hall North Addition', 'huff-hall-addition'], ['Hydrosystems Laboratory', 'uiuc-civil-engineering'], ['Athletics: Baseball, Softball, DIA', 'uiuc-baseball-training-center']]],
+  ['University of Illinois Chicago', [['Discovery Partners Institute', 'uic-discovery-partners-institute']]],
+  ['Illinois State University', [['Fine Arts Complex', 'fine-arts-complex-illinois-state-university']]],
+];
+
+const COLLAB = ['Pelli Clarke Pelli Architects','Thornton Tomasetti','TWBTA','IDEA','Jacobs','OMA','MJMA','Woodhouse Tinucci Architects','SMNGA Ltd.','FORMA Architecture','RATIO Architects','Ross Barney Architects','Farr Associates','Reifsteck Reid Architects','Fitzgerald Associates Architects','Solomon Cordwell Buenz','Booth Hansen Architects','Hammond Beeby Rupert Ainge Architects','Pappageorge Haymes Partners','Hartshorne + Plunkard Architecture','The Architects Collaborative','Studio GC Architecture','Bauhs Dring Seglin Main Architects','Loewenberg Architects','OKW Architects','Weiss Architects','Kathryn Quinn Architects','SWWB Architects, Ltd.','The Steinberg Group','Hirsch Associates Architects','Eifler & Associates','Doyle & Associates Architects','Berger Design Group','Bloodgood Sharp Buster','Amstadter Architects','Warman Olsen Warman Architects','Melvin Cohen & Associates','Seglin Architects','Shroeder Murchie Laya Architects'];
+
+const PEOPLE = [
+  {id:'milind', name:'Milind R. Joglekar, Ph.D., S.E., P.E.', role:'Principal, Founder', img:'img/bios/milind.jpg', principal:true,
+   bio:['Dr. Joglekar uses his over 30 years of experience to advance Stearn-Joglekar’s structural engineering practice and deliver innovative and economical solutions to architectural designs. He has been involved in a wide variety of projects such as higher education, K-12, public libraries, sports arenas, high-rise and multifamily residential, office buildings and retail. Dr. Joglekar has had significant involvement in every Stearn-Joglekar project over the last 25 years. He believes in providing rational and elegant structural solutions to architectural design intents, and his understanding of construction techniques and limitations is well appreciated by contractors and developers, especially for cost savings on renovation projects.','Following his academic career, specializing in large-scale concrete structure experimental testing, Dr. Joglekar moved to Chicago in 1984. He worked in the Chicago office of Skidmore, Owings & Merrill on high-rise office buildings and large-scale infrastructure projects. In 1990, along with Mr. Stearn, he co-founded Stearn-Joglekar, Ltd.','Dr. Joglekar is a member of the City of Chicago’s Commissioner’s Committee to review and update the Chicago Building Code. He has published research papers in the ACI Journal on seismic design and high-rise building structures, and has served on ACI committees including Joints and Connections in Monolithic Concrete Structures, Use of Computers in Structural Engineering, Reinforced Concrete Columns, and Response of Concrete Buildings to Lateral Loads.'],
+   edu:[['Ph.D., Civil Engineering','The University of Texas at Austin, 1984'],['M.A.Sc., Civil Engineering','University of Toronto, 1980'],['B.E., Civil Engineering','University of Poona, India, 1978']],
+   lic:['Licensed Structural Engineer, Illinois','Registered Professional Engineer, Illinois and Wisconsin']},
+  {id:'howard', name:'Howard C. Stearn, R.A.', role:'Principal, Founder', img:'img/bios/howard.jpg', principal:true,
+   bio:['Mr. Stearn has over 25 years of experience on a variety of building types, including commercial, institutional, industrial and residential projects, in both new construction and the renovation of existing structures. He is currently working on infrastructure repair and landmark restoration projects in concrete, steel and masonry buildings, and has provided structural guidance to bring back to life many prestigious historic Chicago structures, including the Old Colony Building in Printer’s Row, the Congress Plaza Hotel on Michigan Avenue and the Congress Theater landmark restoration.','Mr. Stearn has provided architectural and consulting structural engineering services since 1986 and, with Dr. Joglekar, founded Stearn-Joglekar, Ltd. in 1990. His responsibilities include structural design and analysis, architectural coordination, project management, marketing and direct client contact.','Mr. Stearn began his career as a structural engineer with Skidmore, Owings & Merrill in Chicago, where he participated in all phases of structural design for 303 W. Madison, the CTA Loop Elevated Washington-Wells station, and the Canary Wharf development in London’s Docklands, working closely with his colleague Dr. Joglekar.'],
+   edu:[['M.F.A., Architecture/Engineering','University of Illinois Urbana-Champaign, 1985'],['B.S., Architecture','University of Illinois Urbana-Champaign, 1983'],['Phillips Academy','Andover, Massachusetts, 1979']],
+   lic:['Licensed Architect, Illinois']},
+  {id:'matt', name:'Matthew O. Wright, R.A.', role:'Project Engineer', img:'img/bios/matt.jpg',
+   bio:['Mr. Wright has over 18 years of experience in structural design and project engineering. He joined Stearn-Joglekar in 2007 and brings a well-rounded knowledge of architectural principles and engineering. He confidently takes projects from planning to completion and is equally at home with complex renovations and challenging new construction. Matt received his architecture license in 2014 and is pursuing his SE license.'],
+   edu:[['M.F.A. Arch/Eng','UIUC, 2003'],['B.S. Arch','UIUC, 2001']], lic:['Licensed Architect, Illinois']},
+  {id:'adit', name:'Aditya Venkatesan', role:'Project Engineer', img:'img/bios/adit.jpg',
+   bio:['After a bachelor’s degree in Civil Engineering from the National Institute of Technology, Allahabad, Aditya earned his M.S. in Structural Engineering at Northwestern University in 2012. He was an engineering intern and structural analysis assistant at Skidmore, Owings & Merrill in Chicago before joining Stearn-Joglekar in 2013. His background in structural design and advanced analysis software makes him a valuable member of the design team.'],
+   edu:[['M.S. Structural Engineering','Northwestern, 2012'],['B.S. Civil Engineering','NIT Allahabad, 2010']], lic:[]},
+  {id:'siva', name:'Siva Sivasubramanian, S.E., P.E.', role:'Project Engineer', img:'img/bios/siva.jpg',
+   bio:['Siva received his master’s in Civil Engineering at Lawrence Technological University in Michigan, then worked at the consulting structural engineering firm where he had interned. In Chicago he was a project engineer on elementary schools, retail buildings and multi-unit residential developments. He joined Stearn-Joglekar in 2014 and works on higher education, public school and residential projects.'],
+   edu:[['M.S. Civil Eng.','Lawrence Tech, 2012'],['B.S. Civil Eng.','Anna University, 2010']], lic:['Licensed SE, Illinois','Registered PE, Michigan']}
+];
+
+/* ---------- Orb loader ---------- */
+const TINTS = { brass: {r:205,g:179,b:128}, white: {r:240,g:244,b:245}, teal: {r:64,g:178,b:170} };
+function makeOrb(canvas, state, tintKey, px) {
+  const dpr = Math.min(3, devicePixelRatio || 1);
+  canvas.width = Math.round(px * dpr); canvas.height = Math.round(px * dpr);
+  canvas.style.width = canvas.style.height = px + 'px';
+  const ctx = canvas.getContext('2d');
+  const { mode, speed, opts } = ORB.resolvePreset(state, 64);
+  const fn = ORB.MODE_FRAMES[mode];
+  const k = px / 64, tint = TINTS[tintKey] || TINTS.brass;
+  const draw = t => { ctx.setTransform(dpr * k, 0, 0, dpr * k, 0, 0); ctx.clearRect(0, 0, 64, 64); ORB.paintFrame(ctx, fn(64, t, opts), true, tint); };
+  let raf = 0, live = true;
+  if (reduced) { draw(0.6); return { stop() {} }; }
+  const loop = () => { if (!live) return; draw(performance.now() / 1000 * speed); raf = requestAnimationFrame(loop); };
+  loop();
+  return { stop() { live = false; cancelAnimationFrame(raf); } };
+}
+const loader = $('#loader'), pct = $('.ld-pct'), bar = $('.ld-bar'), sheet = $('#sheet');
+let orb = null;
+const settings = { state: store.get('sj-orb') || 'connecting', tint: store.get('sj-tint2') || 'brass' };
+function preload(srcs) {
+  let done = 0;
+  const set = () => { const v = Math.round(done / srcs.length * 100); pct.textContent = pad(Math.min(99, v)); bar.style.transform = `scaleX(${v / 100})`; };
+  set();
+  return Promise.all(srcs.map(src => new Promise(res => { const i = new Image(); i.onload = i.onerror = () => { done++; set(); res(); }; i.src = src; })));
+}
+const wait = ms => new Promise(r => setTimeout(r, ms));
+/* The loader only appears when the first photos are slow to arrive.
+   If they are ready within FAST ms (cached, or a quick connection), the page opens straight to the photos. */
+const FAST = 450;
+function reveal() {
+  document.body.classList.add('ready');
+  if (!sheet.classList.contains('open') && !$('#menu').classList.contains('open')) document.body.classList.remove('locked');
+  go(0, false);
+}
+async function runLoader(force) {
+  loader.hidden = false; loader.classList.remove('done', 'show');
+  document.body.classList.remove('ready'); document.body.classList.add('locked');
+  pct.textContent = '00'; bar.style.transform = 'scaleX(0)';
+  let loaded = false;
+  const loading = Promise.race([preload(HERO.slice(0, 2).map(h => h[1])), wait(7000)]).then(() => { loaded = true; });
+  HERO.slice(2).forEach(h => { const i = new Image(); i.src = h[1]; });
+  if (!force) await Promise.race([loading, wait(FAST)]);
+  if (loaded && !force) { loader.hidden = true; reveal(); return; }
+  loader.classList.add('show');
+  if (orb) orb.stop();
+  orb = makeOrb($('.ld-orb'), settings.state, settings.tint, innerWidth < 640 ? 128 : 168);
+  await Promise.all([loading, wait(reduced ? 300 : force ? 2800 : 1200)]);
+  pct.textContent = '100'; bar.style.transform = 'scaleX(1)';
+  await wait(reduced ? 0 : 300);
+  loader.classList.add('done');
+  reveal();
+  setTimeout(() => { orb.stop(); loader.hidden = true; loader.classList.remove('show', 'done'); }, reduced ? 50 : 1150);
+}
+
+/* ---------- Hero ---------- */
+const slidesEl = $('#slides'), ticksEl = $('#ticks'), cap = $('#cap');
+const DUR = 6500;
+slidesEl.innerHTML = HERO.map(([id, src], i) => `<div class="slide${i ? '' : ' active'}" aria-roledescription="slide" aria-label="${i + 1} of ${HERO.length}"><img src="${src}" alt="${esc(byId[id].name)}" ${i > 2 ? 'loading="lazy"' : ''}></div>`).join('');
+ticksEl.innerHTML = HERO.map(([id]) => `<button aria-label="${esc(byId[id].name)}" style="--dur:${DUR}ms"></button>`).join('');
+$('#count-of').textContent = '/ ' + pad(HERO.length);
+let cur = 0, timer = 0;
+function setCaption(i, animate) {
+  const p = byId[HERO[i][0]];
+  const apply = () => {
+    $('#cap-n').textContent = pad(p.featured);
+    $('#cap-sec').textContent = p.label;
+    $('#cap-name').textContent = p.name;
+    $('#cap-meta').innerHTML = `${esc(p.loc)}${p.fig ? `<span class="cap-fig" style="margin-left:24px"><b>${esc(p.fig)}</b>${esc(p.unit)}</span>` : ''}`;
+    $('#cap-cta').href = '#p-' + p.id;
+    $('#count').textContent = pad(i + 1);
+  };
+  if (!animate) { apply(); return; }
+  cap.classList.add('out');
+  setTimeout(() => { apply(); cap.classList.remove('out'); }, reduced ? 0 : 380);
+}
+function go(i, animate = true) {
+  const s = $$('.slide', slidesEl), t = $$('button', ticksEl);
+  cur = (i + HERO.length) % HERO.length;
+  s.forEach((el, k) => el.classList.toggle('active', k === cur));
+  t.forEach((el, k) => { el.classList.remove('on'); el.classList.toggle('done', k < cur); el.toggleAttribute('aria-current', k === cur); });
+  void ticksEl.offsetWidth;
+  t[cur].classList.add('on');
+  setCaption(cur, animate);
+  clearTimeout(timer);
+  timer = setTimeout(() => go(cur + 1), DUR);
+}
+ticksEl.addEventListener('click', e => { const b = e.target.closest('button'); if (b) go($$('button', ticksEl).indexOf(b)); });
+setCaption(0, false);
+document.addEventListener('visibilitychange', () => { if (document.hidden) clearTimeout(timer); else if (document.body.classList.contains('ready')) go(cur, false); });
+const heroObs = new IntersectionObserver(([e]) => {
+  document.body.classList.toggle('over-hero', e.isIntersecting && e.intersectionRatio > 0.12);
+  document.body.classList.toggle('past-hero', !e.isIntersecting);
+}, { threshold: [0, 0.12, 0.5] });
+heroObs.observe($('.hero'));
+
+/* ---------- Expand on scroll ---------- */
+const ex = $('.expand'), exImg = $('#ex-img'), exImgEl = $('#ex-img img'), exTxt = $('#ex-txt');
+let ticking = false;
+function onScroll() {
+  ticking = false;
+  const r = ex.getBoundingClientRect();
+  const p = Math.min(1, Math.max(0, -r.top / (r.height - innerHeight)));
+  const e = 1 - Math.pow(1 - Math.min(1, p / 0.7), 3);
+  const small = innerWidth < 640;
+  const iy = (small ? 18 : 14) * (1 - e), ix = (small ? 8 : 22) * (1 - e);
+  exImg.style.clipPath = `inset(${iy}vh ${ix}vw ${iy}vh ${ix}vw)`;
+  exImgEl.style.transform = `scale(${1.18 - 0.18 * e})`;
+  const t = Math.min(1, Math.max(0, (p - 0.55) / 0.25));
+  exImg.style.setProperty('--shade', t);
+  exTxt.style.setProperty('--t', t);
+}
+addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(onScroll); } }, { passive: true });
+addEventListener('resize', onScroll);
+onScroll();
+
+/* ---------- Selected projects reel ---------- */
+const reel = $('#reel');
+$('#fp-sub').textContent = `${FEAT.length} featured projects for public, institutional and private owners.`;
+reel.innerHTML = FEAT.map(p => `<a class="fp" href="#p-${esc(p.id)}"><span class="ph"><img src="${esc(p.imgs[0])}" alt="${esc(p.name)}" loading="lazy"></span><span class="fp-top"><span class="bub sm">${pad(p.featured)}</span><span class="lab">${esc(p.label)}</span></span><span class="fp-name">${esc(p.name)}</span><span class="fp-loc">${esc(p.loc)}</span><span class="fp-fig">${p.fig ? `<b>${esc(p.fig)}</b>${esc(p.unit)}` : esc(fact(p, 'Architect'))}</span></a>`).join('');
+const step = () => reel.querySelector('.fp').getBoundingClientRect().width + 20;
+$('#reel-prev').onclick = () => reel.scrollBy({ left: -step(), behavior: reduced ? 'auto' : 'smooth' });
+$('#reel-next').onclick = () => reel.scrollBy({ left: step(), behavior: reduced ? 'auto' : 'smooth' });
+reel.addEventListener('keydown', e => { if (e.key === 'ArrowRight') { e.preventDefault(); $('#reel-next').click(); } if (e.key === 'ArrowLeft') { e.preventDefault(); $('#reel-prev').click(); } });
+let drag = null, moved = false;
+reel.addEventListener('pointerdown', e => { if (e.pointerType !== 'mouse') return; drag = { x: e.clientX, s: reel.scrollLeft }; moved = false; });
+addEventListener('pointermove', e => { if (!drag) return; const dx = e.clientX - drag.x; if (Math.abs(dx) > 5) { moved = true; reel.classList.add('drag'); } reel.scrollLeft = drag.s - dx; });
+addEventListener('pointerup', () => { if (!drag) return; drag = null; reel.classList.remove('drag'); });
+reel.addEventListener('click', e => { if (moved) { e.preventDefault(); moved = false; } });
+reel.addEventListener('dragstart', e => e.preventDefault());
+
+/* ---------- Archive ---------- */
+let filter = 'all', view = 'grid', showAll = false;
+const LIMIT = 10;
+const filtersEl = $('#filters'), out = $('#pj-out');
+const inFilter = p => filter === 'all' || (filter === 'featured' ? !!p.featured : p.sector === filter);
+filtersEl.innerHTML = [['all', 'All', P.length], ['featured', 'Featured', FEAT.length], ...SECTORS.map(c => [c, c, P.filter(p => p.sector === c).length])]
+  .map(([k, l, n]) => `<button data-f="${esc(k)}" aria-pressed="${k === 'all'}">${esc(l)}<sup>${n}</sup></button>`).join('');
+filtersEl.addEventListener('click', e => { const b = e.target.closest('button'); if (b) setFilter(b.dataset.f); });
+$$('.views button').forEach(b => b.addEventListener('click', () => { view = b.dataset.view; $$('.views button').forEach(x => x.setAttribute('aria-pressed', x === b)); render(); }));
+function setFilter(f) { filter = f; showAll = false; $$('button', filtersEl).forEach(b => b.setAttribute('aria-pressed', b.dataset.f === f)); render(); }
+const PATTERN = [[7, 'big'], [5, 'big'], [4, 'sm'], [4, 'sm'], [4, 'sm'], [5, 'big'], [7, 'big'], [4, 'sm'], [4, 'sm'], [4, 'sm']];
+function render() {
+  const list = P.filter(inFilter);
+  $('#pj-count').textContent = list.length;
+  out.classList.add('fading');
+  setTimeout(() => {
+    if (view === 'grid') {
+      const shown = showAll ? list : list.slice(0, LIMIT);
+      out.innerHTML = `<div class="grid">${shown.map((p, i) => {
+        const [span, size] = PATTERN[i % PATTERN.length];
+        return `<a class="tile ${size}" style="--span:${span}" href="#p-${esc(p.id)}"><span class="ti"><img src="${esc(p.imgs[0])}" alt="${esc(p.name)}" loading="lazy">${p.featured ? '<span class="star">Featured</span>' : ''}</span><span class="tc"><span class="n">${pad(i + 1)}</span><span class="tn">${esc(p.name)}</span><span class="tm">${esc(p.loc)} · ${esc(p.label)}</span></span></a>`;
+      }).join('')}</div>${shown.length < list.length ? `<div class="more-wrap"><button class="more" id="more">Show all ${list.length} projects</button></div>` : ''}`;
+    } else {
+      out.innerHTML = `<div class="list">${list.map((p, i) => `<a class="row" href="#p-${esc(p.id)}" data-img="${esc(p.imgs[0])}"><span class="n">${pad(i + 1)}</span><span class="rn">${esc(p.name)}</span><span class="c">${esc(p.loc)}</span><span class="c lb">${esc(p.label)}</span><span class="c fig">${esc(p.fig)}</span></a>`).join('')}</div>`;
+    }
+    out.classList.remove('fading');
+  }, reduced ? 0 : 220);
+}
+render();
+const peek = $('#peek'), peekImg = $('#peek img');
+let px = 0, py = 0, tx = 0, ty = 0, peekRaf = 0;
+function peekLoop() { px += (tx - px) * 0.18; py += (ty - py) * 0.18; peek.style.transform = `translate3d(${px + 28}px,${py - 110}px,0)`; peekRaf = peek.classList.contains('on') ? requestAnimationFrame(peekLoop) : 0; }
+out.addEventListener('mousemove', e => {
+  const row = e.target.closest('.row');
+  tx = e.clientX; ty = e.clientY;
+  if (row) { if (peekImg.getAttribute('src') !== row.dataset.img) peekImg.src = row.dataset.img; if (!peek.classList.contains('on')) { px = tx; py = ty; peek.classList.add('on'); } if (!peekRaf) peekRaf = requestAnimationFrame(peekLoop); }
+  else peek.classList.remove('on');
+});
+out.addEventListener('mouseleave', () => peek.classList.remove('on'));
+out.addEventListener('click', e => { if (e.target.closest('#more')) { showAll = true; render(); } });
+addEventListener('scroll', () => peek.classList.remove('on'), { passive: true });
+
+/* ---------- Owners + collaborators ---------- */
+$('#ow-grid').innerHTML = OWNERS.map(([o, items]) => `<div class="ow"><h3>${esc(o)}</h3><ul>${items.map(([n, id]) => byId[id] ? `<li><a href="#p-${esc(id)}"><span>${esc(n)}</span><span aria-hidden="true">→</span></a></li>` : `<li><span class="plain">${esc(n)}</span></li>`).join('')}</ul></div>`).join('');
+$('#names').innerHTML = COLLAB.map(n => `<span>${esc(n)}</span>`).join(' ');
+
+/* ---------- People ---------- */
+function personBtn(p) {
+  return `<button class="person" data-p="${p.id}" aria-expanded="false" aria-controls="bio-${p.principal ? 'a' : 'b'}"><span class="ph"><img src="${p.img}" alt="Portrait of ${esc(p.name)}" loading="lazy"></span><span class="pn"><span><span class="p-h">${esc(p.name)}</span><span class="role">${esc(p.role)}</span></span><span class="plus" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 12 12" stroke="currentColor" stroke-width="1.8"><path d="M6 0v12M0 6h12"/></svg></span></span></button>`;
+}
+function group(el, list, key, cls) { el.innerHTML = `<div class="pp-row ${cls}">${list.map(personBtn).join('')}</div><div class="bio" id="bio-${key}"><div><div class="bio-in"></div></div></div>`; }
+group($('#pp-principals'), PEOPLE.filter(p => p.principal), 'a', 'principals');
+group($('#pp-team'), PEOPLE.filter(p => !p.principal), 'b', 'team');
+$('#people').addEventListener('click', e => {
+  const b = e.target.closest('.person'); if (!b) return;
+  const p = PEOPLE.find(x => x.id === b.dataset.p);
+  const panel = $('#' + b.getAttribute('aria-controls'));
+  const open = b.getAttribute('aria-expanded') === 'true';
+  $$('.person', b.parentElement).forEach(x => x.setAttribute('aria-expanded', 'false'));
+  if (open) { panel.classList.remove('open'); return; }
+  b.setAttribute('aria-expanded', 'true');
+  $('.bio-in', panel).innerHTML = `<div><h4>${esc(p.name)}</h4><span class="r">${esc(p.role)}</span>${p.bio.map(t => `<p>${esc(t)}</p>`).join('')}</div><dl><div><dt class="lab">Education</dt>${p.edu.map(([a, c]) => `<dd>${esc(a)}<small>${esc(c)}</small></dd>`).join('')}</div>${p.lic.length ? `<div><dt class="lab">Registration</dt>${p.lic.map(l => `<dd>${esc(l)}</dd>`).join('')}</div>` : ''}</dl>`;
+  panel.classList.add('open');
+});
+
+/* ---------- Project sheet ---------- */
+let lastFocus = null;
+function openProject(id) {
+  const p = byId[id]; if (!p) return;
+  const list = P.filter(inFilter);
+  const seq = list.includes(p) ? list : P;
+  const k = seq.indexOf(p), prev = seq[(k - 1 + seq.length) % seq.length], next = seq[(k + 1) % seq.length];
+  if (!sheet.classList.contains('open')) lastFocus = document.activeElement;
+  $('#sh-n').textContent = pad(p.featured || P.indexOf(p) + 1);
+  $('#sh-sec').textContent = p.label;
+  $('#sh-title').textContent = p.name;
+  $('#sh-loc').textContent = p.loc;
+  $('#sh-fig').innerHTML = p.fig ? `<b>${esc(p.fig)}</b><span class="lab">${esc(p.unit)}</span>` : '';
+  $('#sh-desc').textContent = p.desc;
+  $('#sh-facts').innerHTML = p.facts.filter(f => f[1]).map(([a, b]) => `<div><dt class="lab">${esc(a)}</dt><dd>${esc(b)}</dd></div>`).join('');
+  $('#sh-credit').textContent = p.credit;
+  $('#sh-pn').innerHTML = `<a href="#p-${esc(prev.id)}"><span class="lab">Previous</span><b>${esc(prev.name)}</b></a><a href="#p-${esc(next.id)}"><span class="lab">Next</span><b>${esc(next.name)}</b></a>`;
+  const imgs = p.imgs.slice(0, 3), media = $('#sh-media');
+  media.className = 'sh-media' + (imgs.length === 2 ? ' m2' : imgs.length === 3 ? ' m3' : '');
+  media.innerHTML = imgs.map((s, i) => `<div class="sm sm${i}"><img alt="${i ? '' : esc(p.name)}"></div>`).join('');
+  $$('img', media).forEach((img, i) => { img.onload = () => img.classList.add('ok'); img.src = imgs[i]; });
+  sheet.classList.add('open'); sheet.removeAttribute('aria-hidden'); sheet.inert = false;
+  document.body.classList.add('locked', 'sheet-open');
+  $('.sh-body').scrollTop = 0;
+  setTimeout(() => $('#sh-close').focus({ preventScroll: true }), 50);
+}
+function closeProject() {
+  sheet.classList.remove('open'); sheet.setAttribute('aria-hidden', 'true'); sheet.inert = true;
+  document.body.classList.remove('sheet-open');
+  if (document.body.classList.contains('ready')) document.body.classList.remove('locked');
+  if (lastFocus && lastFocus.focus) lastFocus.focus({ preventScroll: true });
+}
+sheet.setAttribute('aria-hidden', 'true'); sheet.inert = true;
+function route() {
+  const m = location.hash.match(/^#p-(.+)$/);
+  if (m) openProject(decodeURIComponent(m[1]));
+  else if (sheet.classList.contains('open')) closeProject();
+}
+addEventListener('hashchange', route);
+$('#sh-close').onclick = () => { try { history.replaceState(null, '', location.pathname + location.search); } catch (e) {} closeProject(); };
+
+/* ---------- Menu ---------- */
+const menu = $('#menu'), menuBtn = $('.menu-btn');
+function toggleMenu(open) {
+  menu.classList.toggle('open', open); menuBtn.setAttribute('aria-expanded', open);
+  document.body.classList.toggle('locked', open || sheet.classList.contains('open'));
+  if (open) setTimeout(() => $('a', menu).focus(), 300); else menuBtn.focus({ preventScroll: true });
+}
+menuBtn.onclick = () => toggleMenu(true);
+$('.menu-close').onclick = () => toggleMenu(false);
+$$('a', menu).forEach(a => a.addEventListener('click', () => { menu.classList.remove('open'); menuBtn.setAttribute('aria-expanded', false); document.body.classList.remove('locked'); }));
+addEventListener('keydown', e => {
+  if (e.key !== 'Escape') return;
+  if (sheet.classList.contains('open')) $('#sh-close').click();
+  else if (menu.classList.contains('open')) toggleMenu(false);
+  else if ($('#concept').classList.contains('open')) $('#cc-toggle').click();
+});
+
+/* ---------- Section dots ---------- */
+const secs = $$('main > section[data-dot]');
+const dots = $('#dots');
+dots.innerHTML = secs.map(sec => `<a href="#${sec.id}" aria-label="${esc(sec.dataset.dot)}"><span>${esc(sec.dataset.dot)}</span>${esc(sec.dataset.letter)}</a>`).join('');
+const dotLinks = $$('a', dots);
+const toneSecs = $$('main > section');
+function onSection() {
+  const mid = innerHeight * 0.45;
+  let idx = 0;
+  secs.forEach((sec, i) => { if (sec.getBoundingClientRect().top <= mid) idx = i; });
+  dotLinks.forEach((a, i) => a.classList.toggle('on', i === idx));
+  let dark = false;
+  toneSecs.forEach(sec => { const r = sec.getBoundingClientRect(); if (r.top <= mid && r.bottom > mid) dark = sec.dataset.tone === 'dark'; });
+  document.body.classList.toggle('tone-dark', dark);
+}
+addEventListener('scroll', () => requestAnimationFrame(onSection), { passive: true });
+addEventListener('resize', onSection);
+onSection();
+
+/* ---------- Full screen (desktop browsers that allow it) ---------- */
+const fsBtn = $('#fs-btn');
+if (document.fullscreenEnabled) fsBtn.classList.add('ok');
+fsBtn.addEventListener('click', () => {
+  const p = document.fullscreenElement ? document.exitFullscreen() : document.documentElement.requestFullscreen();
+  if (p && p.catch) p.catch(() => fsBtn.classList.remove('ok'));
+});
+document.addEventListener('fullscreenchange', () => fsBtn.setAttribute('aria-label', document.fullscreenElement ? 'Exit full screen' : 'Full screen'));
+
+const revealObs = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); revealObs.unobserve(e.target); } }), { rootMargin: '0px 0px -8% 0px' });
+$$('[data-reveal]').forEach(el => revealObs.observe(el));
+
+/* ---------- Concept controls ---------- */
+const cc = $('#concept'), ccT = $('#cc-toggle');
+ccT.onclick = () => { const o = !cc.classList.contains('open'); cc.classList.toggle('open', o); ccT.setAttribute('aria-expanded', o); };
+$('#cc-state').value = settings.state; $('#cc-tint').value = settings.tint;
+$('#cc-state').onchange = e => { settings.state = e.target.value; store.set('sj-orb', settings.state); };
+$('#cc-tint').onchange = e => { settings.tint = e.target.value; store.set('sj-tint2', settings.tint); };
+$('#cc-replay').onclick = () => { cc.classList.remove('open'); ccT.setAttribute('aria-expanded', false); scrollTo({ top: 0 }); runLoader(true); };
+
+$('#yr').textContent = new Date().getFullYear();
+runLoader(false).then(route);
+}
+</script>
+</body>
+</html>
